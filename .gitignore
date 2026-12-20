@@ -1,0 +1,10 @@
+.env*
+*.tmp
+*.log
+node_modules/
+capturas/
+# Documentos internos: se quedan en el ordenador, no en el repositorio público
+INFORME.md
+PENDIENTES.md
+dns-antes.txt
+verificar.ps1

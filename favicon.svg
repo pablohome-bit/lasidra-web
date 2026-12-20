@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect width="64" height="64" rx="14" fill="#F6F0E3"/>
+  <!-- Hoja -->
+  <path d="M33,17 C38,9 48,8 53,12 C48,19 40,21 33,17Z" fill="#5E8C3A" stroke="#1F2A22" stroke-width="2" stroke-linejoin="round"/>
+  <!-- Rabito -->
+  <path d="M31,20 C31,14 33,10 36,8" fill="none" stroke="#1F2A22" stroke-width="2.4" stroke-linecap="round"/>
+  <!-- Manzana -->
+  <path d="M32,22 C24,18 13,22 13,35 C13,47 21,55 28,55 C30,55 31,54 32,53.5 C33,54 34,55 36,55 C43,55 51,47 51,35 C51,22 40,18 32,22Z" fill="#D9962B" fill-opacity="0.4" stroke="#1F2A22" stroke-width="2.4" stroke-linejoin="round"/>
+  <!-- Trazos de grabado -->
+  <path d="M39,26 C44,31 45,42 39,49 M44,32 C47,36 47,42 43,46" fill="none" stroke="#1F2A22" stroke-width="1.5" stroke-linecap="round" opacity="0.65"/>
+</svg>
