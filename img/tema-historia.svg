@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <defs>
+    <clipPath id="mc-hist"><circle cx="40" cy="40" r="35"/></clipPath>
+    <pattern id="ih-hist" width="3.2" height="3.2" patternUnits="userSpaceOnUse" patternTransform="rotate(-36)">
+      <line x1="0" y1="0" x2="0" y2="3.2" stroke="#1F2A22" stroke-width="0.52" stroke-opacity="0.42"/>
+    </pattern>
+    <pattern id="ix-hist" width="3.4" height="3.4" patternUnits="userSpaceOnUse" patternTransform="rotate(36)">
+      <line x1="0" y1="0" x2="0" y2="3.4" stroke="#1F2A22" stroke-width="0.45" stroke-opacity="0.28"/>
+    </pattern>
+  </defs>
+  <circle cx="40" cy="40" r="36.5" fill="#FFFBF2" stroke="#1F2A22" stroke-width="1" stroke-opacity="0.3"/>
+  <circle cx="40" cy="40" r="34" fill="none" stroke="#1F2A22" stroke-width="0.55" stroke-opacity="0.2" stroke-dasharray="2 2"/>
+  <g clip-path="url(#mc-hist)">
+    <!-- Sombra base -->
+  <ellipse cx="40" cy="64" rx="20" ry="3" fill="url(#ih-hist)" opacity="0.55"/>
+  <!-- Pliego de pergamino con ondulación orgánica -->
+  <path d="M21,19 C21,16.5 23,15 25.5,15 H52 C55,15 57,17 57,20 L55,58 C55,61 52.5,63 49.5,63 H23 C20,63 18.5,61 19,58 Z" fill="#F6F0E3" stroke="#1F2A22" stroke-width="1.3" stroke-linejoin="round"/>
+  <!-- Banda lateral de sombra rayada -->
+  <path d="M47,16 H52 C55,16 56.5,17.5 56.5,20 L54.8,58 C54.8,60.8 52.5,62.5 49.5,62.5 H45.5 Z" fill="url(#ih-hist)"/>
+  <!-- Voluta superior del pergamino -->
+  <path d="M18.5,20 C18.5,17.2 20.8,15 23.8,15 H53.5 C56.5,15 58.5,17.2 58.5,20 C58.5,22.6 56.5,24.5 53.5,24.5 H23.8 C20.8,24.5 18.5,22.6 18.5,20 Z" fill="#D9962B" fill-opacity="0.24" stroke="#1F2A22" stroke-width="1.25"/>
+  <ellipse cx="23.2" cy="20" rx="2.6" ry="3.2" fill="url(#ih-hist)" stroke="#1F2A22" stroke-width="0.85"/>
+  <!-- Trazos caligráficos finos -->
+  <path d="M25,31 Q31,29.5 37,31 T48,31 M25,36.5 H45 M25,41.5 H47 M25,46.5 H39 M24.5,51.5 H34" fill="none" stroke="#1F2A22" stroke-width="0.9" stroke-linecap="round" opacity="0.72"/>
+  <!-- Cintas y sello de lacre -->
+  <path d="M43,53 L40,67 L44.8,63.5 L49.5,67 L47,53" fill="#B5652A" fill-opacity="0.42" stroke="#1F2A22" stroke-width="1.1" stroke-linejoin="round"/>
+  <circle cx="45" cy="52.5" r="6.2" fill="#B5652A" fill-opacity="0.48" stroke="#1F2A22" stroke-width="1.25"/>
+  <circle cx="45" cy="52.5" r="4.8" fill="url(#ih-hist)"/>
+  <circle cx="45" cy="52.5" r="3.4" fill="none" stroke="#1F2A22" stroke-width="0.75"/>
+  <!-- Pluma de ave grabada -->
+  <path d="M49,43 C52,31 58,21 64,16 C64,24 59,35 51,44 Z" fill="#5E8C3A" fill-opacity="0.24" stroke="#1F2A22" stroke-width="1.15" stroke-linejoin="round"/>
+  <path d="M53,38 L57,37 M55,33 L60,31.5 M57.5,27.5 L62,26" stroke="#1F2A22" stroke-width="0.65" opacity="0.75"/>
+  <path d="M45.5,48.5 L63.5,16.5" fill="none" stroke="#1F2A22" stroke-width="1.05" stroke-linecap="round"/>
+  </g>
+</svg>

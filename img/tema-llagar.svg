@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <defs>
+    <clipPath id="mc-llagar"><circle cx="40" cy="40" r="35"/></clipPath>
+    <pattern id="ih-llagar" width="3.2" height="3.2" patternUnits="userSpaceOnUse" patternTransform="rotate(-36)">
+      <line x1="0" y1="0" x2="0" y2="3.2" stroke="#1F2A22" stroke-width="0.52" stroke-opacity="0.42"/>
+    </pattern>
+    <pattern id="ix-llagar" width="3.4" height="3.4" patternUnits="userSpaceOnUse" patternTransform="rotate(36)">
+      <line x1="0" y1="0" x2="0" y2="3.4" stroke="#1F2A22" stroke-width="0.45" stroke-opacity="0.28"/>
+    </pattern>
+  </defs>
+  <circle cx="40" cy="40" r="36.5" fill="#FFFBF2" stroke="#1F2A22" stroke-width="1" stroke-opacity="0.3"/>
+  <circle cx="40" cy="40" r="34" fill="none" stroke="#1F2A22" stroke-width="0.55" stroke-opacity="0.2" stroke-dasharray="2 2"/>
+  <g clip-path="url(#mc-llagar)">
+    <!-- Montantes de roble con veta y rayado -->
+  <rect x="19" y="18" width="5.2" height="41" rx="0.8" fill="#B5652A" fill-opacity="0.24" stroke="#1F2A22" stroke-width="1.25"/>
+  <rect x="21.5" y="18" width="2.7" height="41" fill="url(#ih-llagar)"/>
+  <rect x="55.8" y="18" width="5.2" height="41" rx="0.8" fill="#B5652A" fill-opacity="0.24" stroke="#1F2A22" stroke-width="1.25"/>
+  <rect x="58.3" y="18" width="2.7" height="41" fill="url(#ih-llagar)"/>
+  <!-- Viga superior -->
+  <rect x="15.5" y="16" width="49" height="6" rx="1.2" fill="#D9962B" fill-opacity="0.3" stroke="#1F2A22" stroke-width="1.3"/>
+  <path d="M16.5,19 H63.5" stroke="#1F2A22" stroke-width="0.55" opacity="0.45"/>
+  <!-- Husillo de madera tallado -->
+  <rect x="37.6" y="22" width="4.8" height="17.5" fill="#FFFBF2" stroke="#1F2A22" stroke-width="1.2"/>
+  <path d="M37.6,25 L42.4,26.8 M37.6,28.6 L42.4,30.4 M37.6,32.2 L42.4,34 M37.6,35.8 L42.4,37.6" stroke="#1F2A22" stroke-width="0.85"/>
+  <!-- Marranos / tablones de apriete -->
+  <rect x="26" y="39.5" width="28" height="4.5" rx="0.8" fill="#FFFBF2" stroke="#1F2A22" stroke-width="1.25"/>
+  <rect x="26" y="39.5" width="28" height="4.5" fill="url(#ih-llagar)"/>
+  <!-- Tres manzanas (ácida, dulce, amarga) con hendidura y rabito -->
+  <g stroke="#1F2A22" stroke-width="1.2">
+    <circle cx="31" cy="49.5" r="4.8" fill="#5E8C3A" fill-opacity="0.38"/>
+    <circle cx="40" cy="49.5" r="4.8" fill="#D9962B" fill-opacity="0.44"/>
+    <circle cx="49" cy="49.5" r="4.8" fill="#B5652A" fill-opacity="0.42"/>
+  </g>
+  <path d="M31,44.7 L31.8,43 M40,44.7 L40.8,43 M49,44.7 L49.8,43" stroke="#1F2A22" stroke-width="0.85" stroke-linecap="round"/>
+  <!-- Masera de piedra con caño y gota de mosto -->
+  <path d="M16,55 H64 V59.5 H43 L41.5,62 H38.5 L37,59.5 H16 Z" fill="#F6F0E3" stroke="#1F2A22" stroke-width="1.3" stroke-linejoin="round"/>
+  <path d="M40,62.8 C38.3,65.6 38.4,68 40,68 C41.6,68 41.7,65.6 40,62.8 Z" fill="#D9962B" stroke="#1F2A22" stroke-width="1.05"/>
+  </g>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <defs>
+    <clipPath id="mc-fiest"><circle cx="40" cy="40" r="35"/></clipPath>
+    <pattern id="ih-fiest" width="3.2" height="3.2" patternUnits="userSpaceOnUse" patternTransform="rotate(-36)">
+      <line x1="0" y1="0" x2="0" y2="3.2" stroke="#1F2A22" stroke-width="0.52" stroke-opacity="0.42"/>
+    </pattern>
+    <pattern id="ix-fiest" width="3.4" height="3.4" patternUnits="userSpaceOnUse" patternTransform="rotate(36)">
+      <line x1="0" y1="0" x2="0" y2="3.4" stroke="#1F2A22" stroke-width="0.45" stroke-opacity="0.28"/>
+    </pattern>
+  </defs>
+  <circle cx="40" cy="40" r="36.5" fill="#FFFBF2" stroke="#1F2A22" stroke-width="1" stroke-opacity="0.3"/>
+  <circle cx="40" cy="40" r="34" fill="none" stroke="#1F2A22" stroke-width="0.55" stroke-opacity="0.2" stroke-dasharray="2 2"/>
+  <g clip-path="url(#mc-fiest)">
+    <!-- Dos cuerdas de banderines festivos cruzadas -->
+  <path d="M13,22 Q40,33 67,20" fill="none" stroke="#1F2A22" stroke-width="1.2" stroke-linecap="round"/>
+  <polygon points="19,24.2 26,26.4 21.5,34.5" fill="#5E8C3A" fill-opacity="0.4" stroke="#1F2A22" stroke-width="1.05" stroke-linejoin="round"/>
+  <polygon points="30,27 37,28 33.2,36.8" fill="#D9962B" fill-opacity="0.48" stroke="#1F2A22" stroke-width="1.05" stroke-linejoin="round"/>
+  <polygon points="41.5,27.6 48.5,26.5 45.2,36" fill="#B5652A" fill-opacity="0.42" stroke="#1F2A22" stroke-width="1.05" stroke-linejoin="round"/>
+  <polygon points="53,25.2 60,22.6 57.2,32" fill="#5E8C3A" fill-opacity="0.4" stroke="#1F2A22" stroke-width="1.05" stroke-linejoin="round"/>
+  <!-- Tablero de mesa de espicha -->
+  <rect x="15" y="59.5" width="50" height="3.5" rx="1" fill="url(#ih-fiest)" stroke="#1F2A22" stroke-width="1.2"/>
+  <!-- Dos vasos anchos de sidra con culín en el fondo -->
+  <g>
+    <path d="M23,41.5 L24.8,59.5 H35.6 L37.4,41.5 Z" fill="#FFFBF2" stroke="#1F2A22" stroke-width="1.25" stroke-linejoin="round"/>
+    <path d="M24.3,53.8 L24.8,59.5 H35.6 L36.1,53.8 Q30.2,54.8 24.3,53.8 Z" fill="#D9962B" fill-opacity="0.52"/>
+    <path d="M31.5,41.5 H37 L35.6,59.5 H31.5 Z" fill="url(#ih-fiest)" opacity="0.42"/>
+    <ellipse cx="30.2" cy="41.5" rx="7.2" ry="1.5" fill="#FFFBF2" stroke="#1F2A22" stroke-width="0.9"/>
+  </g>
+  <g>
+    <path d="M42.6,41.5 L44.4,59.5 H55.2 L57,41.5 Z" fill="#FFFBF2" stroke="#1F2A22" stroke-width="1.25" stroke-linejoin="round"/>
+    <path d="M43.9,53.8 L44.4,59.5 H55.2 L55.7,53.8 Q49.8,54.8 43.9,53.8 Z" fill="#D9962B" fill-opacity="0.52"/>
+    <path d="M51,41.5 H56.6 L55.2,59.5 H51 Z" fill="url(#ih-fiest)" opacity="0.42"/>
+    <ellipse cx="49.8" cy="41.5" rx="7.2" ry="1.5" fill="#FFFBF2" stroke="#1F2A22" stroke-width="0.9"/>
+  </g>
+  </g>
+</svg>

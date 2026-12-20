@@ -1,5 +1,5 @@
 /* ==========================================================================
-   lasidra.es — Grabado botánico con luz de sidra
+   lasidra.es — Grabado botánico con luz de sidra (Versión 2)
    Sin dependencias externas. Fuentes locales en fonts/.
    ========================================================================== */
 
@@ -65,7 +65,7 @@
   /* Líneas y sombras editoriales */
   --filete: rgba(31, 42, 34, 0.14);
   --filete-fuerte: rgba(31, 42, 34, 0.28);
-  --sombra-papel: 0 12px 32px -18px rgba(31, 42, 34, 0.22);
+  --sombra-papel: 0 14px 34px -18px rgba(31, 42, 34, 0.24);
 
   /* Tipografía */
   --font-serif: 'Fraunces Variable', Georgia, 'Times New Roman', serif;
@@ -114,6 +114,14 @@ main {
   flex: 1 0 auto;
 }
 
+.svg-defs {
+  position: absolute;
+  width: 0;
+  height: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
 img,
 svg {
   display: block;
@@ -123,7 +131,8 @@ svg {
 
 h1,
 h2,
-h3 {
+h3,
+h4 {
   margin: 0;
   font-family: var(--font-serif);
   font-optical-sizing: auto;
@@ -135,7 +144,7 @@ h3 {
 }
 
 h1 {
-  font-size: clamp(2.25rem, 4.7vw, 4.15rem);
+  font-size: clamp(2.2rem, 4.5vw, 4rem);
   line-height: 1.06;
   letter-spacing: -0.028em;
 }
@@ -145,9 +154,15 @@ h2 {
 }
 
 h3 {
-  font-size: clamp(1.125rem, 1.35vw, 1.3rem);
+  font-size: clamp(1.2rem, 1.55vw, 1.45rem);
   font-weight: 600;
-  line-height: 1.25;
+  line-height: 1.24;
+}
+
+h4 {
+  font-size: clamp(1.08rem, 1.25vw, 1.22rem);
+  font-weight: 600;
+  line-height: 1.26;
 }
 
 p,
@@ -174,22 +189,22 @@ a {
 }
 
 .section {
-  padding-block: clamp(3.75rem, 7.5vw, 6.5rem);
+  padding-block: clamp(3.75rem, 7.2vw, 6.25rem);
   scroll-margin-top: calc(var(--header-h) + 1rem);
   position: relative;
 }
 
 .section-header {
   max-width: 44rem;
-  margin-bottom: clamp(2rem, 4vw, 3.25rem);
+  margin-bottom: clamp(2rem, 4vw, 3.1rem);
 }
 
 .section-lead {
-  margin-top: 0.9rem;
-  font-size: clamp(1.05rem, 1.4vw, 1.22rem);
+  margin-top: 0.85rem;
+  font-size: clamp(1.04rem, 1.35vw, 1.2rem);
   line-height: 1.58;
   color: var(--tinta-suave);
-  max-width: 38rem;
+  max-width: 39rem;
 }
 
 /* Degradado estático accesible (ámbar-texto a cobre-texto) */
@@ -200,6 +215,27 @@ a {
   color: transparent;
   padding-bottom: 0.08em;
   margin-bottom: -0.08em;
+}
+
+/* Rótulo obligatorio de ilustración generada con IA */
+.ai-caption {
+  margin-top: 0.55rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.78rem;
+  font-weight: 520;
+  letter-spacing: 0.015em;
+  color: var(--tinta-suave);
+}
+
+.ai-caption::before {
+  content: '';
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background-color: var(--cobre-texto);
+  flex-shrink: 0;
 }
 
 /* Enlace de salto accesible */
@@ -278,7 +314,7 @@ a {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 1.25rem;
+  gap: 1rem;
 }
 
 .brand {
@@ -312,15 +348,15 @@ a {
 .site-nav {
   display: none;
   align-items: center;
-  gap: 0.2rem;
+  gap: 0.15rem;
 }
 
 .site-nav a {
   display: inline-flex;
   align-items: center;
   min-height: 44px;
-  padding-inline: 0.72rem;
-  font-size: 0.94rem;
+  padding-inline: 0.68rem;
+  font-size: 0.93rem;
   font-weight: 500;
   color: var(--tinta);
   text-decoration: none;
@@ -348,7 +384,7 @@ a {
   padding: 0.72rem 1.35rem;
   border-radius: 999px;
   font-family: var(--font-sans);
-  font-size: 0.96rem;
+  font-size: 0.95rem;
   font-weight: 580;
   line-height: 1.1;
   text-decoration: none;
@@ -437,14 +473,14 @@ a {
   transform: translateY(-5px) rotate(-45deg);
 }
 
-/* Cajón móvil con @starting-style (entrada 300ms, salida 210ms) */
+/* Cajón móvil con @starting-style (entrada 300ms, salida 200ms) */
 .mobile-menu-backdrop {
   position: fixed;
   inset: 0;
   z-index: 95;
   background-color: rgba(31, 42, 34, 0.34);
   opacity: 0;
-  transition: opacity 210ms var(--ease-out), display 210ms allow-discrete;
+  transition: opacity 200ms var(--ease-out), display 200ms allow-discrete;
 }
 
 .mobile-menu-backdrop.is-open {
@@ -516,7 +552,7 @@ a {
   padding-inline: 0.75rem;
   border-radius: var(--radius-sm);
   font-family: var(--font-serif);
-  font-size: 1.18rem;
+  font-size: 1.16rem;
   font-weight: 520;
   color: var(--tinta);
   text-decoration: none;
@@ -536,7 +572,7 @@ a {
   width: 100%;
 }
 
-@media (min-width: 960px) {
+@media (min-width: 980px) {
   .site-nav {
     display: flex;
   }
@@ -553,12 +589,12 @@ a {
 }
 
 /* ==========================================================================
-   Hero editorial con grano de papel SVG estático y burbujas finas
+   1. Hero: texto a la izquierda y lámina «pomarada» recortada a la derecha
    ========================================================================== */
 .hero {
   position: relative;
   min-height: calc(min(100svh, 860px) - var(--header-h));
-  padding-block: clamp(2.5rem, 5.5vw, 4.75rem) clamp(3.25rem, 6.5vw, 5.25rem);
+  padding-block: clamp(2.25rem, 5vw, 4.5rem) clamp(3rem, 6vw, 5rem);
   border-bottom: 1px solid var(--filete);
   overflow: hidden;
   display: flex;
@@ -636,7 +672,7 @@ a {
 
 @media (min-width: 900px) {
   .hero-grid {
-    grid-template-columns: minmax(0, 1.12fr) minmax(0, 0.98fr);
+    grid-template-columns: minmax(0, 1.05fr) minmax(0, 1.02fr);
   }
 }
 
@@ -644,12 +680,12 @@ a {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  gap: 1.35rem;
+  gap: 1.3rem;
 }
 
 .hero-lead {
-  font-size: clamp(1.08rem, 1.55vw, 1.28rem);
-  line-height: 1.55;
+  font-size: clamp(1.06rem, 1.48vw, 1.24rem);
+  line-height: 1.56;
   color: var(--tinta-suave);
   max-width: 34rem;
 }
@@ -657,22 +693,37 @@ a {
 .hero-actions {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.85rem;
-  margin-top: 0.35rem;
+  gap: 0.8rem;
+  margin-top: 0.3rem;
 }
 
 .hero-plate {
   margin: 0;
   justify-self: center;
-  width: min(100%, 540px);
+  width: 100%;
+  max-width: 560px;
 }
 
-.hero-plate img {
+.hero-plate-frame {
+  background-color: var(--crema);
+  padding: clamp(0.55rem, 1.2vw, 0.85rem);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--filete-fuerte);
+  box-shadow: var(--sombra-papel);
+}
+
+.hero-plate-frame img {
   width: 100%;
   height: auto;
+  border-radius: calc(var(--radius-lg) - 6px);
+  border: 1px solid var(--filete);
 }
 
-/* Entrada palabra a palabra del titular del hero (solo si JS arrancó) */
+.hero-plate .ai-caption {
+  padding-inline: 0.25rem;
+}
+
+/* Entrada palabra a palabra del titular del hero */
 html.js-motion .hero-word {
   display: inline-block;
   padding-bottom: 0.08em;
@@ -692,7 +743,6 @@ html.js-motion .hero-word {
   }
 }
 
-/* Único barrido de luz ámbar-cobre de 1,6 s tras aparecer las palabras; termina en tinta */
 html.js-motion .hero-title.is-sweeping {
   background-image: linear-gradient(
     105deg,
@@ -727,84 +777,27 @@ html.js-motion .hero-title.is-sweeping .accent-grad {
   }
 }
 
-/* Entrada de la lámina del hero (clip-path suave al cargar) */
 html.js-motion .hero-plate {
-  animation: heroPlateReveal 780ms var(--ease-out) 120ms both;
+  animation: heroPlateReveal 760ms var(--ease-out) 110ms both;
 }
 
 @keyframes heroPlateReveal {
   from {
     opacity: 0;
-    clip-path: inset(0 0 14% 0);
+    clip-path: inset(0 0 12% 0);
     transform: translateY(10px) scale(0.97);
   }
   to {
     opacity: 1;
     clip-path: inset(0 0 0 0);
-    transform: translateY(0) scale(1);
+    transform: scale(1);
   }
 }
 
 /* ==========================================================================
-   3. Qué es lasidra.es — Manifiesto editorial de página abierta
-   ========================================================================== */
-.section-manifesto {
-  background-color: var(--crema);
-  border-bottom: 1px solid var(--filete);
-}
-
-.manifesto-layout {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: clamp(2rem, 5vw, 4.5rem);
-  align-items: start;
-}
-
-@media (min-width: 860px) {
-  .manifesto-layout {
-    grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
-  }
-
-  .manifesto-intro {
-    position: sticky;
-    top: calc(var(--header-h) + 2rem);
-  }
-}
-
-.manifesto-list {
-  margin: 0;
-  display: grid;
-  gap: 0;
-}
-
-.manifesto-row {
-  padding-block: 1.65rem;
-  border-top: 1px solid var(--filete-fuerte);
-  display: grid;
-  gap: 0.45rem;
-}
-
-.manifesto-row:last-child {
-  border-bottom: 1px solid var(--filete);
-}
-
-.manifesto-row dt {
-  font-family: var(--font-serif);
-  font-size: clamp(1.2rem, 1.6vw, 1.42rem);
-  font-weight: 600;
-  color: var(--tinta);
-}
-
-.manifesto-row dd {
-  color: var(--tinta-suave);
-  font-size: 1.02rem;
-  max-width: 36rem;
-}
-
-/* ==========================================================================
-   4. Las vidas de la manzana — Pieza principal
-   Escritorio: línea guía SVG con bifurcación tras Sidra + lámina sticky
-   Móvil: carrusel con scroll-snap y botones accesibles
+   2. Las vidas de la manzana — La infografía estrella
+   Escritorio: árbol -> prensa -> tonel y bifurcación real en Y hacia vasija y alambique
+   Móvil: esquema compacto con los 5 iconos de grabado + carrusel scroll-snap
    ========================================================================== */
 .section-vidas {
   border-bottom: 1px solid var(--filete);
@@ -827,10 +820,26 @@ html.js-motion .hero-plate {
   display: none;
 }
 
-/* Diagrama de bifurcación compacto en móvil */
+/* Estilos de los medallones de grabado reutilizables */
+.vico-ring {
+  fill: var(--crema);
+  stroke: var(--filete-fuerte);
+  stroke-width: 1.5;
+  transition: fill 220ms var(--ease-out), stroke 220ms var(--ease-out);
+}
+
+.vico-inner {
+  fill: none;
+  stroke: var(--tinta);
+  stroke-width: 0.65;
+  stroke-dasharray: 2 2;
+  opacity: 0.3;
+}
+
+/* Esquema compacto con los 5 iconos en móvil */
 .vidas-branch-mobile {
-  width: min(100%, 320px);
-  margin: 0 auto 1.25rem;
+  width: min(100%, 340px);
+  margin: 0 auto 1.2rem;
 }
 
 .mguide-line {
@@ -842,21 +851,31 @@ html.js-motion .hero-plate {
   stroke: var(--verde-texto);
 }
 
-.mguide-dot {
-  fill: var(--crema);
-  stroke: var(--filete-fuerte);
-  stroke-width: 2;
-  transition: fill 220ms var(--ease-out), stroke 220ms var(--ease-out), transform 220ms var(--ease-out);
+.mguide-vinagre.is-lit {
+  stroke: var(--cobre);
 }
 
-.mguide-dot.is-reached {
-  fill: var(--verde);
-  stroke: var(--verde-texto);
+.mguide-destilado.is-lit {
+  stroke: var(--ambar-texto);
 }
 
-.mguide-dot.is-current {
-  fill: var(--ambar);
+.mguide-icon {
+  opacity: 0.62;
+  transition: opacity 220ms var(--ease-out), filter 220ms var(--ease-out);
+}
+
+.mguide-icon.is-reached {
+  opacity: 0.92;
+}
+
+.mguide-icon.is-current {
+  opacity: 1;
+  filter: drop-shadow(0 2px 6px rgba(217, 150, 43, 0.42));
+}
+
+.mguide-icon.is-current .vico-ring {
   stroke: var(--tinta);
+  stroke-width: 2.2;
 }
 
 /* Carrusel scroll-snap en móvil */
@@ -887,14 +906,16 @@ html.js-motion .hero-plate {
   font: inherit;
   color: inherit;
   background-color: var(--crema);
-  border: 1.5px solid var(--filete);
+  border: 1.5px solid var(--filete-fuerte);
   border-radius: var(--radius-md);
-  padding: 1.35rem 1.25rem;
+  padding: 1.25rem 1.2rem;
   display: grid;
   grid-template-columns: auto 1fr;
-  gap: 0.9rem;
+  gap: 1rem;
   align-items: start;
   cursor: pointer;
+  position: relative;
+  z-index: 2;
   transition:
     transform 150ms var(--ease-out),
     border-color 200ms var(--ease-out),
@@ -910,42 +931,71 @@ html.js-motion .hero-plate {
   box-shadow: var(--sombra-papel);
 }
 
+.vida-icon-wrap {
+  position: relative;
+  width: 58px;
+  height: 58px;
+  flex-shrink: 0;
+}
+
+.vida-icon {
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  transition: transform 220ms var(--ease-out), filter 220ms var(--ease-out);
+}
+
+.vida-step.is-reached .vida-icon .vico-ring {
+  stroke: var(--verde-texto);
+}
+
+.vida-step.is-active .vida-icon {
+  transform: scale(1.06);
+  filter: drop-shadow(0 4px 10px rgba(217, 150, 43, 0.36));
+}
+
+.vida-step.is-active .vida-icon .vico-ring {
+  fill: #FFF6E3;
+  stroke: var(--ambar-texto);
+  stroke-width: 2.2;
+}
+
 .vida-num {
-  width: 2rem;
-  height: 2rem;
+  position: absolute;
+  right: -3px;
+  bottom: -3px;
+  width: 1.45rem;
+  height: 1.45rem;
   border-radius: 50%;
   display: inline-flex;
   align-items: center;
   justify-content: center;
   font-family: var(--font-serif);
-  font-weight: 620;
-  font-size: 0.95rem;
+  font-weight: 650;
+  font-size: 0.78rem;
   background-color: var(--papel);
-  color: var(--verde-texto);
-  border: 1.5px solid var(--verde-texto);
-  flex-shrink: 0;
-  margin-top: 0.1rem;
+  color: var(--tinta);
+  border: 1.4px solid var(--tinta);
   transition: background-color 200ms ease, color 200ms ease;
 }
 
 .vida-step.is-active .vida-num {
   background-color: var(--tinta);
-  border-color: var(--tinta);
   color: var(--crema);
 }
 
 .vida-body {
   display: flex;
   flex-direction: column;
-  gap: 0.45rem;
+  gap: 0.4rem;
   min-width: 0;
 }
 
 .vida-media-inline {
   display: block;
   width: 100%;
-  max-width: 260px;
-  margin: 0 auto 0.65rem;
+  max-width: 240px;
+  margin: 0 auto 0.6rem;
 }
 
 .vida-media-inline img {
@@ -955,19 +1005,19 @@ html.js-motion .hero-plate {
 
 .vida-title {
   font-family: var(--font-serif);
-  font-size: 1.24rem;
+  font-size: 1.22rem;
   font-weight: 600;
   color: var(--tinta);
 }
 
 .vida-text {
   color: var(--tinta-suave);
-  font-size: 0.98rem;
-  line-height: 1.55;
+  font-size: 0.96rem;
+  line-height: 1.54;
 }
 
 .vidas-controls {
-  margin-top: 1rem;
+  margin-top: 0.95rem;
   display: flex;
   justify-content: space-between;
   gap: 0.75rem;
@@ -981,11 +1031,11 @@ html.js-motion .hero-plate {
   display: none;
 }
 
-/* Escritorio >= 960px: línea guía vertical con bifurcación real + lámina sticky */
+/* Escritorio >= 960px: esquema real en Y (1 -> 2 -> 3 y dos ramas en paralelo 4 | 5) + lámina grande al lado */
 @media (min-width: 960px) {
   .vidas-stage {
-    grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
-    gap: clamp(2.5rem, 5vw, 4.5rem);
+    grid-template-columns: minmax(0, 1.22fr) minmax(0, 0.86fr);
+    gap: clamp(2.25rem, 4.5vw, 4rem);
   }
 
   .vidas-branch-mobile,
@@ -994,22 +1044,19 @@ html.js-motion .hero-plate {
     display: none;
   }
 
-  .vidas-track-wrap {
-    padding-left: 5.75rem;
-  }
-
   .vidas-guide {
     display: block;
     position: absolute;
-    top: 0;
-    left: 0;
-    width: 5.25rem;
+    inset: 0;
+    width: 100%;
     height: 100%;
     pointer-events: none;
+    z-index: 1;
   }
 
   .guide-base path {
-    stroke: rgba(31, 42, 34, 0.16);
+    stroke: rgba(31, 42, 34, 0.18);
+    stroke-dasharray: 4 5;
   }
 
   .guide-active path {
@@ -1017,18 +1064,18 @@ html.js-motion .hero-plate {
     transition: stroke-dashoffset 260ms var(--ease-out), stroke 220ms ease;
   }
 
-  .guide-branch-vinagre {
+  .guide-active .guide-branch-vinagre {
     stroke: var(--cobre);
   }
 
-  .guide-branch-destilado {
+  .guide-active .guide-branch-destilado {
     stroke: var(--ambar-texto);
   }
 
   .guide-node {
-    fill: var(--papel);
+    fill: var(--crema);
     stroke: var(--filete-fuerte);
-    stroke-width: 2;
+    stroke-width: 2.2;
     transition: fill 220ms var(--ease-out), stroke 220ms var(--ease-out);
   }
 
@@ -1043,9 +1090,9 @@ html.js-motion .hero-plate {
   }
 
   .vidas-steps {
-    display: flex;
-    flex-direction: column;
-    gap: 1.35rem;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2.15rem 1.35rem;
     overflow: visible;
     padding: 0;
     scroll-snap-type: none;
@@ -1055,35 +1102,47 @@ html.js-motion .hero-plate {
     flex: none;
   }
 
-  /* Separación visual clara de las dos ramas nacidas de Sidra */
-  .vida-branch-a {
-    margin-top: 0.65rem;
-    position: relative;
+  /* Pasos 1, 2 y 3 forman el tronco central; pasos 4 y 5 abren las dos ramas en paralelo */
+  .vida-step[data-branch='tronco'],
+  .vida-step[data-branch='nudo'] {
+    grid-column: 1 / -1;
+    max-width: 31rem;
+    width: 100%;
+    margin-inline: auto;
   }
 
+  .vida-branch-a,
   .vida-branch-b {
-    position: relative;
+    margin-top: 2.2rem;
+  }
+
+  .vida-branch-a .vida-trigger,
+  .vida-branch-b .vida-trigger {
+    height: 100%;
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+    padding: 1.25rem 1.2rem;
   }
 
   .vida-branch-a .vida-trigger {
-    border-left: 3px solid var(--cobre);
+    border-top: 3.5px solid var(--cobre);
   }
 
   .vida-branch-b .vida-trigger {
-    border-left: 3px solid var(--ambar);
+    border-top: 3.5px solid var(--ambar);
   }
 
   .vida-trigger {
-    padding: 1.45rem 1.5rem;
-    background-color: rgba(255, 251, 242, 0.72);
+    background-color: var(--crema);
+    padding: 1.2rem 1.35rem;
   }
 
   .vida-step.is-active .vida-trigger {
     background-color: var(--crema);
-    transform: translateX(4px);
+    transform: translateY(-2px);
   }
 
-  /* Columna derecha sticky con lámina botánica */
+  /* Lámina botánica grande sticky a la derecha */
   .vidas-plate-col {
     display: block;
     position: sticky;
@@ -1094,7 +1153,7 @@ html.js-motion .hero-plate {
     background-color: var(--crema);
     border: 1px solid var(--filete-fuerte);
     border-radius: var(--radius-lg);
-    padding: clamp(1.5rem, 3vw, 2.5rem);
+    padding: clamp(1.5rem, 2.8vw, 2.35rem);
     box-shadow: var(--sombra-papel);
     position: relative;
   }
@@ -1112,7 +1171,7 @@ html.js-motion .hero-plate {
     position: relative;
     aspect-ratio: 380 / 360;
     width: 100%;
-    max-width: 400px;
+    max-width: 390px;
     margin-inline: auto;
   }
 
@@ -1139,7 +1198,7 @@ html.js-motion .hero-plate {
   }
 
   .vidas-plate-dots {
-    margin-top: 1.25rem;
+    margin-top: 1.2rem;
     display: flex;
     justify-content: center;
     gap: 0.55rem;
@@ -1160,128 +1219,668 @@ html.js-motion .hero-plate {
 }
 
 /* ==========================================================================
-   5. Gijón — Lámina vertical izquierda + cuadrícula editorial 2x2 derecha
+   3. Gijón — Composición de libro ilustrado (dos y dos desplazadas, 7/5 y 5/7)
    ========================================================================== */
 .section-gijon {
   background-color: var(--crema);
   border-bottom: 1px solid var(--filete);
 }
 
-.gijon-layout {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: clamp(2.25rem, 5vw, 4.5rem);
-  align-items: center;
-}
-
-@media (min-width: 900px) {
-  .gijon-layout {
-    grid-template-columns: minmax(0, 0.72fr) minmax(0, 1.28fr);
-  }
-}
-
-.gijon-plate-wrap {
-  background-color: var(--papel);
-  border: 1px solid var(--filete);
-  border-radius: var(--radius-lg);
-  padding: clamp(1.25rem, 2.5vw, 2rem);
-  justify-self: center;
-  width: min(100%, 340px);
-}
-
-.gijon-grid {
+.gijon-spread {
   list-style: none;
-  margin: clamp(1.75rem, 3vw, 2.5rem) 0 0;
+  margin: 0;
   padding: 0;
   display: grid;
   grid-template-columns: 1fr;
-  gap: 1.5rem 2.25rem;
+  gap: 2.25rem;
 }
 
-@media (min-width: 600px) {
-  .gijon-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+@media (min-width: 720px) {
+  .gijon-spread {
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    gap: 2.5rem 2.25rem;
+    align-items: start;
+  }
+
+  .gijon-plate-wide {
+    grid-column: span 7;
+  }
+
+  .gijon-plate-narrow {
+    grid-column: span 5;
+  }
+
+  .gijon-offset-down {
+    margin-top: 3.25rem;
+  }
+
+  .gijon-offset-up {
+    margin-top: -1rem;
   }
 }
 
-.gijon-item {
-  padding-top: 1.15rem;
-  border-top: 1.5px solid var(--filete-fuerte);
-  display: grid;
-  gap: 0.45rem;
+.gijon-plate-card {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
 }
 
-.gijon-item p {
+.gijon-figure {
+  margin: 0;
+}
+
+.gijon-img-frame {
+  background-color: var(--papel);
+  padding: clamp(0.5rem, 1vw, 0.75rem);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--filete-fuerte);
+  box-shadow: var(--sombra-papel);
+  overflow: hidden;
+}
+
+.gijon-img-frame img {
+  width: 100%;
+  height: auto;
+  border-radius: calc(var(--radius-md) - 4px);
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+}
+
+/* En la lámina ancha, encuadre panorámico de libro ilustrado en escritorio */
+@media (min-width: 720px) {
+  .gijon-plate-wide .gijon-img-frame img {
+    aspect-ratio: 4 / 3;
+    object-position: center 42%;
+  }
+}
+
+.gijon-card-copy {
+  padding-inline: 0.2rem;
+  display: grid;
+  gap: 0.35rem;
+  max-width: 34rem;
+}
+
+.gijon-card-copy p {
   color: var(--tinta-suave);
   font-size: 0.98rem;
 }
 
 /* ==========================================================================
-   6. La sidra en el mundo — Panorámica con ramas y nube de etiquetas
+   4. La sidra en el mundo — Mapa Natural Earth + recuadro Europa occidental
+   Leyenda debajo como texto, no como botones (sin elevación ni cursor).
    ========================================================================== */
 .section-mundo {
   border-bottom: 1px solid var(--filete);
 }
 
-.mundo-wrap {
-  display: flex;
-  flex-direction: column;
+.mapa-diptych {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
   align-items: center;
-  text-align: center;
 }
 
-.mundo-ornament {
-  width: min(100%, 520px);
-  margin-bottom: 1.25rem;
+@media (min-width: 960px) {
+  .mapa-diptych {
+    grid-template-columns: minmax(0, 1.38fr) minmax(0, 1fr);
+    gap: 1.5rem;
+  }
 }
 
-.mundo-header {
-  max-width: 38rem;
-}
-
-.mundo-header .section-lead {
-  margin-inline: auto;
-}
-
-.regiones-list {
-  list-style: none;
-  margin: clamp(2rem, 4vw, 2.75rem) 0 0;
-  padding: 0;
-  max-width: 54rem;
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 0.65rem 0.75rem;
-}
-
-.region-tag {
-  padding: 0.55rem 1.1rem;
-  border-radius: 999px;
+.mapa-panel {
   background-color: var(--crema);
   border: 1px solid var(--filete-fuerte);
+  border-radius: var(--radius-lg);
+  padding: clamp(0.55rem, 1.2vw, 0.95rem);
+  box-shadow: var(--sombra-papel);
+}
+
+.mapa-canvas {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  border-radius: calc(var(--radius-lg) - 6px);
+}
+
+.mapa-canvas-world {
+  aspect-ratio: 880 / 440;
+}
+
+.mapa-canvas-europa {
+  aspect-ratio: 540 / 440;
+}
+
+.mapa-canvas > img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.mapa-overlay-svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.map-pt {
+  fill: var(--verde-texto);
+  stroke: var(--crema);
+  stroke-width: 1.3;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+.gijon-pulse {
+  fill: none;
+  stroke: var(--ambar);
+  stroke-width: 1.8;
+  opacity: 0;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+/* Animación de entrada escalonada de puntos al hacer scroll; Gijón primero con pulso único */
+html.js-motion .mapa-diptych:not(.is-map-visible) .map-pt {
+  opacity: 0;
+}
+
+html.js-motion .mapa-diptych.is-map-visible .map-pt {
+  animation: mapPointIn 420ms var(--ease-out) var(--pt-delay, 0ms) both;
+}
+
+html.js-motion .mapa-diptych.is-map-visible .gijon-pulse {
+  animation: gijonSinglePulse 1100ms var(--ease-out) 120ms 1 forwards;
+}
+
+@keyframes mapPointIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes gijonSinglePulse {
+  0% {
+    opacity: 0.9;
+    transform: scale(0.35);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(1.85);
+  }
+}
+
+/* Etiquetas HTML legibles incluso a 360 px */
+.mapa-labels {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.map-label {
+  position: absolute;
+  left: var(--lx, 0%);
+  top: var(--ly, 0%);
+  transform: translate(0, -50%);
+  padding: 0.1rem 0.36rem;
+  border-radius: 4px;
+  background-color: rgba(255, 251, 242, 0.92);
+  border: 1px solid rgba(31, 42, 34, 0.24);
+  font-size: clamp(0.69rem, 1.05vw, 0.78rem);
+  font-weight: 560;
+  line-height: 1.2;
   color: var(--tinta);
-  font-size: 0.95rem;
-  font-weight: 500;
-  cursor: default;
-  transition: transform 170ms var(--ease-out), border-color 170ms ease;
+  white-space: nowrap;
+}
+
+.map-label-right {
+  transform: translate(-100%, -50%);
+}
+
+.map-label-center {
+  transform: translate(-50%, -50%);
+}
+
+.map-label-gijon {
+  background-color: var(--tinta);
+  border-color: var(--tinta);
+  color: var(--crema);
+  font-family: var(--font-serif);
+  font-weight: 650;
+  padding: 0.14rem 0.46rem;
+}
+
+.mapa-meta {
+  margin-top: 0.85rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.83rem;
+  color: var(--tinta-suave);
+}
+
+/* Leyenda de regiones como texto editorial corrido, no como botones */
+.regiones-leyenda {
+  list-style: none;
+  margin: 1.35rem 0 0;
+  padding: 1.15rem 0 0;
+  border-top: 1px solid var(--filete);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 0;
+  font-family: var(--font-serif);
+  font-size: clamp(0.96rem, 1.2vw, 1.06rem);
+  color: var(--tinta);
+}
+
+.regiones-leyenda li {
+  display: inline-flex;
+  align-items: center;
+}
+
+.regiones-leyenda li + li::before {
+  content: '·';
+  margin-inline: 0.55rem;
+  color: var(--cobre-texto);
+  font-weight: 700;
 }
 
 /* ==========================================================================
-   7. Los temas que vamos a contar — Único grupo de tarjetas con tilt (máx 4°)
+   5. Así será cada ficha — Página de enciclopedia con anotaciones dibujadas
    ========================================================================== */
-.section-temas {
+.section-ficha {
   background-color: var(--crema);
   border-bottom: 1px solid var(--filete);
 }
 
+.ficha-diagram {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.75rem;
+  align-items: start;
+  perspective: 1000px;
+}
+
+@media (min-width: 960px) {
+  .ficha-diagram {
+    grid-template-columns: minmax(0, 1.22fr) minmax(0, 0.88fr);
+    gap: 3.75rem;
+  }
+}
+
+.ficha-sheet {
+  background-color: var(--papel);
+  border: 1.5px solid var(--filete-fuerte);
+  border-radius: var(--radius-lg);
+  padding: clamp(1.5rem, 3.2vw, 2.5rem);
+  box-shadow: var(--sombra-papel);
+  position: relative;
+  z-index: 2;
+  transform-style: preserve-3d;
+}
+
+.ficha-sheet::before {
+  content: '';
+  position: absolute;
+  inset: 8px;
+  border: 1px solid var(--filete);
+  border-radius: calc(var(--radius-lg) - 5px);
+  pointer-events: none;
+}
+
+.ficha-sheet-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-bottom: 0.9rem;
+  border-bottom: 1px solid var(--filete-fuerte);
+}
+
+.ficha-tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.24rem 0.7rem;
+  border-radius: 999px;
+  background-color: var(--crema);
+  border: 1px solid var(--ambar-texto);
+  color: var(--ambar-texto);
+  font-size: 0.78rem;
+  font-weight: 620;
+  letter-spacing: 0.02em;
+}
+
+.ficha-flourish {
+  width: 44px;
+  height: 10px;
+  border-top: 1px solid var(--filete-fuerte);
+  border-bottom: 1px solid var(--filete);
+  position: relative;
+}
+
+.ficha-flourish::after {
+  content: '';
+  position: absolute;
+  right: 0;
+  top: 50%;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background-color: var(--ambar);
+  transform: translateY(-50%);
+}
+
+.ficha-title {
+  margin-top: 1.15rem;
+  font-size: clamp(1.55rem, 2.4vw, 2.05rem);
+}
+
+.ficha-part {
+  margin-top: 0.85rem;
+}
+
+.ficha-summary {
+  font-size: clamp(1.04rem, 1.3vw, 1.15rem);
+  line-height: 1.58;
+  color: var(--tinta);
+}
+
+.ficha-profundiza-block {
+  margin-top: 1.25rem;
+  padding-top: 1.15rem;
+  border-top: 1px dashed var(--filete-fuerte);
+}
+
+.ficha-toggle-chevron {
+  width: 8px;
+  height: 8px;
+  border-right: 1.8px solid currentColor;
+  border-bottom: 1.8px solid currentColor;
+  transform: rotate(45deg) translateY(-1px);
+  transition: transform 180ms var(--ease-out);
+}
+
+.ficha-toggle[aria-expanded='true'] .ficha-toggle-chevron {
+  transform: rotate(-135deg) translateY(-1px);
+}
+
+/* Segunda capa Profundiza: la altura cambia sin animar; el contenido entra con fundido y desplazamiento leve */
+.ficha-deep {
+  margin-top: 1rem;
+  padding: 1.15rem 1.2rem;
+  background-color: var(--crema);
+  border: 1px solid var(--filete-fuerte);
+  border-left: 3px solid var(--ambar-texto);
+  border-radius: var(--radius-sm);
+}
+
+.ficha-deep:not([hidden]) .ficha-deep-inner {
+  animation: profundizaIn 220ms var(--ease-out) both;
+}
+
+@keyframes profundizaIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.ficha-deep-copy {
+  font-size: 0.96rem;
+  color: var(--tinta-suave);
+}
+
+.ficha-skeleton-lines {
+  margin-top: 0.85rem;
+  display: grid;
+  gap: 0.52rem;
+}
+
+/* Campos Fuente, Fecha, Fiabilidad y Tipo */
+.ficha-ledger {
+  margin: 1.45rem 0 0;
+  padding-top: 1.15rem;
+  border-top: 1.5px solid var(--filete-fuerte);
+  display: grid;
+  gap: 0.72rem;
+}
+
+.ficha-ledger-group {
+  display: grid;
+  gap: 0.72rem;
+}
+
+.ficha-ledger-row {
+  display: grid;
+  grid-template-columns: 6.25rem 1fr;
+  align-items: center;
+  gap: 0.85rem;
+  padding-block: 0.25rem;
+}
+
+.ficha-ledger-row dt {
+  font-family: var(--font-serif);
+  font-size: 0.94rem;
+  font-weight: 600;
+  color: var(--tinta);
+}
+
+.ficha-ledger-row dd {
+  display: flex;
+  align-items: center;
+}
+
+/* Barras de esqueleto editoriales */
+.skel-bar {
+  display: block;
+  height: 9px;
+  border-radius: 999px;
+  background-color: rgba(31, 42, 34, 0.11);
+  border: 1px solid rgba(31, 42, 34, 0.14);
+}
+
+.skel-w-lg { width: min(100%, 13.5rem); }
+.skel-w-md { width: min(100%, 9.5rem); }
+.skel-w-sm { width: min(100%, 6.2rem); }
+.skel-line-1 { width: 94%; }
+.skel-line-2 { width: 82%; }
+.skel-line-3 { width: 64%; }
+
+/* Sello A/B/C dibujado sin ninguna letra marcada */
+.reliability-stamp {
+  display: inline-grid;
+  grid-template-columns: repeat(3, 2rem);
+  border: 1.4px solid var(--tinta);
+  border-radius: 5px;
+  background-color: var(--crema);
+  overflow: hidden;
+}
+
+.stamp-cell {
+  height: 1.65rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-serif);
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: rgba(31, 42, 34, 0.56);
+}
+
+.stamp-cell + .stamp-cell {
+  border-left: 1px solid var(--filete-fuerte);
+}
+
+/* SVG de líneas finas con punto que conectan cada parte en escritorio */
+.ficha-leaders-svg {
+  display: none;
+}
+
+@media (min-width: 960px) {
+  .ficha-leaders-svg {
+    display: block;
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 3;
+  }
+}
+
+.ficha-annotations {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 1rem;
+  position: relative;
+  z-index: 2;
+}
+
+@media (min-width: 960px) {
+  .ficha-annotations {
+    padding-top: 1.25rem;
+    gap: 1.2rem;
+  }
+}
+
+.ficha-note {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0.7rem;
+  align-items: baseline;
+  padding: 0.75rem 0.95rem;
+  background-color: var(--papel);
+  border: 1px solid var(--filete);
+  border-radius: var(--radius-sm);
+}
+
+.ficha-note-pin {
+  width: 22px;
+  height: 10px;
+  position: relative;
+  display: inline-block;
+  flex-shrink: 0;
+}
+
+.ficha-note-pin::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 50%;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: var(--cobre-texto);
+  transform: translateY(-50%);
+}
+
+.ficha-note-pin::after {
+  content: '';
+  position: absolute;
+  left: 6px;
+  right: 0;
+  top: 50%;
+  height: 1px;
+  background-color: var(--tinta);
+  opacity: 0.48;
+}
+
+@media (min-width: 960px) {
+  .ficha-note-pin {
+    width: 8px;
+  }
+
+  .ficha-note-pin::after {
+    display: none;
+  }
+}
+
+.ficha-note strong {
+  font-family: var(--font-serif);
+  font-weight: 600;
+  color: var(--tinta);
+  margin-right: 0.3rem;
+}
+
+.ficha-note span {
+  color: var(--tinta-suave);
+  font-size: 0.94rem;
+}
+
+/* Tres reglas editoriales debajo de la ficha */
+.ficha-rules {
+  list-style: none;
+  margin: clamp(2.25rem, 4.5vw, 3.25rem) 0 0;
+  padding: clamp(1.5rem, 3vw, 2rem) 0 0;
+  border-top: 1px solid var(--filete-fuerte);
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem 2rem;
+}
+
+@media (min-width: 760px) {
+  .ficha-rules {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.ficha-rule {
+  padding-left: 0.95rem;
+  border-left: 2px solid var(--verde-texto);
+  display: grid;
+  gap: 0.25rem;
+}
+
+.ficha-rule strong {
+  font-family: var(--font-serif);
+  font-size: 1.06rem;
+  font-weight: 600;
+  color: var(--tinta);
+}
+
+.ficha-rule span {
+  font-size: 0.94rem;
+  color: var(--tinta-suave);
+}
+
+/* ==========================================================================
+   6. Lo que estamos preparando — Los temas (con iconos) + Los formatos (con miniaturas)
+   ========================================================================== */
+.section-preparando {
+  border-bottom: 1px solid var(--filete);
+}
+
+.prep-block + .prep-block {
+  margin-top: clamp(3rem, 5.5vw, 4.5rem);
+}
+
+.prep-subtitle {
+  margin-bottom: 1.35rem;
+  padding-bottom: 0.65rem;
+  border-bottom: 1px solid var(--filete-fuerte);
+}
+
+/* Los temas: sin inclinación, con su icono de grabado propio */
 .temas-grid {
   list-style: none;
   margin: 0;
   padding: 0;
   display: grid;
   grid-template-columns: 1fr;
-  gap: 1.25rem;
-  perspective: 900px;
+  gap: 1.15rem;
 }
 
 @media (min-width: 640px) {
@@ -1293,100 +1892,124 @@ html.js-motion .hero-plate {
 @media (min-width: 980px) {
   .temas-grid {
     grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 1.5rem;
+    gap: 1.35rem;
   }
 }
 
 .tema-card {
-  background-color: var(--papel);
+  background-color: var(--crema);
   border: 1px solid var(--filete-fuerte);
-  border-top: 3px solid var(--verde);
   border-radius: var(--radius-md);
-  padding: 1.6rem 1.5rem 1.75rem;
-  display: flex;
-  flex-direction: column;
-  gap: 0.6rem;
-  transform-style: preserve-3d;
-  transition: border-color 180ms ease;
-}
-
-.tema-card:nth-child(3n + 2) {
-  border-top-color: var(--ambar);
-}
-
-.tema-card:nth-child(3n) {
-  border-top-color: var(--cobre);
-}
-
-.tema-card p {
-  color: var(--tinta-suave);
-  font-size: 0.97rem;
-}
-
-/* ==========================================================================
-   8. Lo que estamos preparando — Índice editorial + botella en margen
-   ========================================================================== */
-.section-preparando {
-  border-bottom: 1px solid var(--filete);
-}
-
-.preparando-layout {
+  padding: 1.35rem 1.35rem 1.45rem;
   display: grid;
-  grid-template-columns: 1fr;
-  gap: clamp(2rem, 4vw, 4rem);
+  grid-template-columns: 60px 1fr;
+  gap: 1rem;
   align-items: start;
 }
 
-@media (min-width: 960px) {
-  .preparando-layout {
-    grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.55fr);
-  }
+.tema-icon {
+  width: 60px;
+  height: 60px;
+  flex-shrink: 0;
 }
 
-.preparando-list {
+.tema-copy {
+  display: grid;
+  gap: 0.35rem;
+}
+
+.tema-copy p {
+  color: var(--tinta-suave);
+  font-size: 0.94rem;
+}
+
+/* Los formatos: seis tarjetas con miniatura dibujada */
+.formatos-grid {
   list-style: none;
   margin: 0;
   padding: 0;
-  border-top: 1px solid var(--filete-fuerte);
-}
-
-.preparando-row {
-  padding-block: 1.25rem;
-  border-bottom: 1px solid var(--filete);
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 0.6rem 1.5rem;
-}
-
-.preparando-copy {
-  flex: 1 1 20rem;
   display: grid;
-  gap: 0.25rem;
+  grid-template-columns: 1fr;
+  gap: 1.35rem;
 }
 
-.preparando-copy p {
+@media (min-width: 640px) {
+  .formatos-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 980px) {
+  .formatos-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.5rem;
+  }
+}
+
+.formato-card {
+  background-color: var(--crema);
+  border: 1px solid var(--filete-fuerte);
+  border-radius: var(--radius-md);
+  padding: 0.85rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.95rem;
+}
+
+.formato-thumb {
+  width: 100%;
+  aspect-ratio: 320 / 168;
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  background-color: var(--papel);
+}
+
+.formato-thumb img,
+.formato-thumb svg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.dic-words {
+  font-family: var(--font-serif);
+  fill: var(--tinta);
+}
+
+.formato-body {
+  padding: 0 0.35rem 0.45rem;
+  display: grid;
+  gap: 0.45rem;
+}
+
+.formato-head {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: start;
+  gap: 0.65rem;
+}
+
+.formato-body p {
   color: var(--tinta-suave);
-  font-size: 0.96rem;
+  font-size: 0.94rem;
 }
 
 .status-badge {
   display: inline-flex;
   align-items: center;
-  padding: 0.26rem 0.72rem;
+  padding: 0.2rem 0.62rem;
   border-radius: 999px;
-  background-color: var(--crema);
+  background-color: var(--papel);
   border: 1px solid var(--verde-texto);
   color: var(--verde-texto);
-  font-size: 0.8rem;
+  font-size: 0.76rem;
   font-weight: 600;
   letter-spacing: 0.02em;
   flex-shrink: 0;
 }
 
 .editorial-note {
-  margin-top: 1.85rem;
+  margin-top: 2rem;
   padding: 1rem 1.25rem;
   background-color: var(--crema);
   border-left: 3px solid var(--ambar);
@@ -1395,77 +2018,8 @@ html.js-motion .hero-plate {
   font-size: 0.94rem;
 }
 
-.preparando-aside {
-  display: none;
-}
-
-@media (min-width: 960px) {
-  .preparando-aside {
-    display: flex;
-    justify-content: center;
-    position: sticky;
-    top: calc(var(--header-h) + 2.5rem);
-  }
-
-  .preparando-aside img {
-    width: min(100%, 240px);
-  }
-}
-
 /* ==========================================================================
-   9. Cómo trabajamos — Pliego de principios editoriales
-   ========================================================================== */
-.section-rigor {
-  background-color: var(--crema);
-  border-bottom: 1px solid var(--filete);
-}
-
-.rigor-frame {
-  border: 1px solid var(--filete-fuerte);
-  border-radius: var(--radius-lg);
-  padding: clamp(2rem, 4.5vw, 3.5rem);
-  background-color: var(--papel);
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: clamp(2rem, 4vw, 3.5rem);
-}
-
-@media (min-width: 920px) {
-  .rigor-frame {
-    grid-template-columns: minmax(0, 0.72fr) minmax(0, 1.28fr);
-    align-items: start;
-  }
-}
-
-.rigor-grid {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 1.5rem 2rem;
-}
-
-@media (min-width: 600px) {
-  .rigor-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-}
-
-.rigor-item {
-  padding-left: 1rem;
-  border-left: 2px solid var(--verde-texto);
-  display: grid;
-  gap: 0.35rem;
-}
-
-.rigor-item p {
-  color: var(--tinta-suave);
-  font-size: 0.96rem;
-}
-
-/* ==========================================================================
-   11 y 12. Contacto y Síguenos — Díptico de cierre
+   7. Contacto — «Cuéntanos tu llagar» + Síguenos discreto al lado
    ========================================================================== */
 .section-cierre {
   padding-block: clamp(3.5rem, 6.5vw, 5.5rem);
@@ -1474,45 +2028,41 @@ html.js-motion .hero-plate {
 .cierre-grid {
   display: grid;
   grid-template-columns: 1fr;
-  gap: 2rem;
+  gap: 1.75rem;
+  align-items: start;
 }
 
-@media (min-width: 820px) {
+@media (min-width: 840px) {
   .cierre-grid {
-    grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr);
+    grid-template-columns: minmax(0, 1.45fr) minmax(0, 0.72fr);
     gap: 2.5rem;
   }
 }
 
-.cierre-contacto,
-.cierre-siguenos {
+.cierre-contacto {
   background-color: var(--crema);
   border: 1px solid var(--filete-fuerte);
   border-radius: var(--radius-lg);
   padding: clamp(1.75rem, 3.5vw, 2.75rem);
   display: flex;
   flex-direction: column;
-  justify-content: flex-start;
-  gap: 1.05rem;
+  align-items: flex-start;
+  gap: 1.15rem;
 }
 
-.cierre-contacto .contact-mail {
-  margin-top: auto;
-  padding-top: 0.45rem;
-}
-
-.cierre-siguenos p {
-  color: var(--tinta-suave);
-  font-size: 1.04rem;
+.cierre-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  margin-top: 0.25rem;
 }
 
 .contact-mail {
   display: inline-flex;
   align-items: center;
-  min-height: 46px;
-  align-self: flex-start;
+  min-height: 44px;
   font-family: var(--font-serif);
-  font-size: clamp(1.3rem, 2.2vw, 1.75rem);
+  font-size: clamp(1.12rem, 1.7vw, 1.35rem);
   font-weight: 560;
   color: var(--verde-texto);
   text-decoration: underline;
@@ -1522,6 +2072,20 @@ html.js-motion .hero-plate {
 
 .contact-mail:active {
   transform: scale(0.97);
+}
+
+/* Bloque Síguenos más discreto */
+.cierre-siguenos {
+  padding: clamp(1.35rem, 2.5vw, 2rem);
+  border-left: 2px solid var(--filete-fuerte);
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.cierre-siguenos p {
+  color: var(--tinta-suave);
+  font-size: 0.96rem;
 }
 
 /* ==========================================================================
@@ -1650,7 +2214,7 @@ html.js-motion .hero-plate {
 }
 
 /* ==========================================================================
-   Hover solo con puntero fino y capacidad hover
+   Hover solo con puntero fino y capacidad hover (sin hover en leyenda ni en temas)
    ========================================================================== */
 @media (hover: hover) and (pointer: fine) {
   .site-nav a:hover {
@@ -1675,11 +2239,6 @@ html.js-motion .hero-plate {
     background-color: var(--crema);
   }
 
-  .region-tag:hover {
-    transform: translateY(-2px);
-    border-color: var(--verde-texto);
-  }
-
   .contact-mail:hover {
     color: var(--cobre-texto);
   }
@@ -1692,9 +2251,6 @@ html.js-motion .hero-plate {
 
 /* ==========================================================================
    Revelados al hacer scroll
-   1) Nativo con animation-timeline: view() dentro de @supports
-   2) Fallback con IntersectionObserver (html.js-io-reveal)
-   Sin JS y sin soporte, todo queda visible desde el inicio.
    ========================================================================== */
 @supports (animation-timeline: view()) {
   @media (prefers-reduced-motion: no-preference) {
@@ -1708,12 +2264,6 @@ html.js-motion .hero-plate {
       animation: revealClip linear both;
       animation-timeline: view();
       animation-range: entry 0% cover 24%;
-    }
-
-    .region-tag {
-      animation: revealTag linear both;
-      animation-timeline: view();
-      animation-range: entry 0% entry 90%;
     }
 
     @keyframes revealUp {
@@ -1742,17 +2292,6 @@ html.js-motion .hero-plate {
         opacity: 1;
         clip-path: inset(0 0 0 0);
         transform: scale(1);
-      }
-    }
-
-    @keyframes revealTag {
-      from {
-        opacity: 0;
-        transform: translateY(10px) scale(0.96);
-      }
-      to {
-        opacity: 1;
-        transform: translateY(0) scale(1);
       }
     }
   }
@@ -1791,20 +2330,6 @@ html.js-io-reveal .reveal-plate.is-revealed {
   transform: scale(1);
 }
 
-html.js-io-reveal .region-tag {
-  opacity: 0;
-  transform: translateY(10px) scale(0.96);
-  transition:
-    opacity 360ms var(--ease-out) var(--tag-delay, 0ms),
-    transform 360ms var(--ease-out) var(--tag-delay, 0ms),
-    border-color 170ms ease;
-}
-
-html.js-io-reveal .region-tag.is-revealed {
-  opacity: 1;
-  transform: translateY(0) scale(1);
-}
-
 /* ==========================================================================
    prefers-reduced-motion: reduce
    Sin desplazamientos, inclinaciones, burbujas, barrido ni dibujo por scroll;
@@ -1816,14 +2341,16 @@ html.js-io-reveal .region-tag.is-revealed {
   }
 
   .hero-bubbles,
-  .progress-bar {
+  .progress-bar,
+  .gijon-pulse {
     display: none;
   }
 
   .reveal-item,
   .reveal-plate,
-  .region-tag,
-  .hero-word {
+  .hero-plate,
+  .hero-word,
+  .map-pt {
     opacity: 1 !important;
     transform: none !important;
     filter: none !important;
@@ -1849,6 +2376,19 @@ html.js-io-reveal .region-tag.is-revealed {
     filter: none;
   }
 
+  .ficha-deep:not([hidden]) .ficha-deep-inner {
+    animation: profundizaFadeOnly 150ms ease both;
+  }
+
+  @keyframes profundizaFadeOnly {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+
   .mobile-menu {
     transform: none;
     transition: opacity 150ms ease, display 150ms allow-discrete;
@@ -1861,9 +2401,9 @@ html.js-io-reveal .region-tag.is-revealed {
 
   .btn,
   .btn:active,
-  .region-tag,
   .vida-trigger,
-  .vida-step.is-active .vida-trigger {
+  .vida-step.is-active .vida-trigger,
+  .vida-step.is-active .vida-icon {
     transform: none !important;
   }
 
@@ -1889,7 +2429,7 @@ html.js-io-reveal .region-tag.is-revealed {
 
   .reveal-item,
   .reveal-plate,
-  .region-tag {
+  .map-pt {
     opacity: 1 !important;
     transform: none !important;
     filter: none !important;

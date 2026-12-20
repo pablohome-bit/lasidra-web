@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 168" width="320" height="168">
+  <defs>
+    <pattern id="mh-guia" width="5.5" height="5.5" patternUnits="userSpaceOnUse" patternTransform="rotate(-36)">
+      <line x1="0" y1="0" x2="0" y2="5.5" stroke="#1F2A22" stroke-width="0.55" stroke-opacity="0.22"/>
+    </pattern>
+  </defs>
+  <rect width="320" height="168" rx="10" fill="#F6F0E3"/>
+  <rect x="6" y="6" width="308" height="156" rx="7" fill="#FFFBF2" stroke="#1F2A22" stroke-width="1" stroke-opacity="0.28"/>
+  <clipPath id="mg-c"><rect x="14" y="14" width="292" height="140" rx="5"/></clipPath>
+  <g clip-path="url(#mg-c)">
+    <rect x="14" y="14" width="292" height="140" fill="#F6F0E3"/>
+    <path d="M24,28 H115 M36,36 H98 M205,28 H292 M224,36 H282" stroke="#1F2A22" stroke-width="0.6" stroke-opacity="0.22" stroke-linecap="round"/>
+    <path d="M14,68 Q62,72 118,58 C126,55 125,38 134,29 C145,20 166,21 174,31 C181,40 176,56 186,60 Q238,76 306,54 L306,154 L14,154 Z" fill="#FFFBF2" stroke="#1F2A22" stroke-width="1.45" stroke-linejoin="round"/>
+    <g fill="url(#mh-guia)" stroke="#1F2A22" stroke-width="0.85" stroke-opacity="0.62">
+      <rect x="30" y="82" width="38" height="24" rx="2"/>
+      <rect x="76" y="80" width="42" height="26" rx="2"/>
+      <rect x="128" y="72" width="44" height="30" rx="2"/>
+      <rect x="182" y="78" width="46" height="26" rx="2"/>
+      <rect x="238" y="74" width="48" height="28" rx="2"/>
+      <rect x="30" y="114" width="46" height="26" rx="2"/>
+      <rect x="86" y="114" width="52" height="26" rx="2"/>
+      <rect x="148" y="112" width="48" height="28" rx="2"/>
+      <rect x="206" y="112" width="64" height="28" rx="2"/>
+      <path d="M140,36 H166 V54 H140 Z"/>
+    </g>
+    <path d="M98,92 Q132,68 153,46 Q180,74 214,91" fill="none" stroke="#8A4A1C" stroke-width="1.5" stroke-dasharray="3.5 3" stroke-linecap="round"/>
+    <circle cx="98" cy="92" r="4.8" fill="#5E8C3A" stroke="#1F2A22" stroke-width="1.35"/>
+    <circle cx="153" cy="46" r="5.4" fill="#D9962B" stroke="#1F2A22" stroke-width="1.45"/>
+    <circle cx="214" cy="91" r="4.8" fill="#B5652A" stroke="#1F2A22" stroke-width="1.35"/>
+  </g>
+  <rect x="14" y="14" width="292" height="140" rx="5" fill="none" stroke="#1F2A22" stroke-width="1" stroke-opacity="0.32"/>
+</svg>

@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>La sidra del mundo, contada desde Gijón · lasidra.es</title>
-  <meta name="description" content="Divulgación cultural sobre la sidra, con fuentes y por niveles: la manzana, el llagar, Gijón y las regiones sidreras del mundo.">
+  <meta name="description" content="Una obra de consulta sobre la sidra, con fuentes y por niveles: la manzana, el llagar, Gijón y las regiones sidreras del mundo.">
   <meta name="robots" content="noindex, follow">
   <meta name="theme-color" content="#F6F0E3">
   <link rel="canonical" href="https://lasidra.es/">
@@ -12,7 +12,7 @@
   <meta property="og:locale" content="es_ES">
   <meta property="og:site_name" content="lasidra.es">
   <meta property="og:title" content="La sidra del mundo, contada desde Gijón · lasidra.es">
-  <meta property="og:description" content="Divulgación cultural sobre la sidra, con fuentes y por niveles: la manzana, el llagar, Gijón y las regiones sidreras del mundo.">
+  <meta property="og:description" content="Una obra de consulta sobre la sidra, con fuentes y por niveles: la manzana, el llagar, Gijón y las regiones sidreras del mundo.">
   <meta property="og:url" content="https://lasidra.es/">
   <meta property="og:image" content="https://lasidra.es/og-image.png">
   <meta property="og:image:width" content="1200">
@@ -20,7 +20,7 @@
   <meta property="og:image:alt" content="Grabado de una manzana con su hoja junto a un vaso de sidra · lasidra.es">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="La sidra del mundo, contada desde Gijón · lasidra.es">
-  <meta name="twitter:description" content="Divulgación cultural sobre la sidra, con fuentes y por niveles: la manzana, el llagar, Gijón y las regiones sidreras del mundo.">
+  <meta name="twitter:description" content="Una obra de consulta sobre la sidra, con fuentes y por niveles: la manzana, el llagar, Gijón y las regiones sidreras del mundo.">
   <meta name="twitter:image" content="https://lasidra.es/og-image.png">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -43,6 +43,81 @@
 
   <div class="progress-bar" aria-hidden="true"></div>
 
+  <!-- Definiciones SVG reutilizables: cinco iconos de grabado para «Las vidas de la manzana» -->
+  <svg class="svg-defs" aria-hidden="true" focusable="false">
+    <defs>
+      <pattern id="vh-pat" width="3.2" height="3.2" patternUnits="userSpaceOnUse" patternTransform="rotate(-36)">
+        <line x1="0" y1="0" x2="0" y2="3.2" stroke="#1F2A22" stroke-width="0.52" stroke-opacity="0.38"></line>
+      </pattern>
+
+      <symbol id="ico-vida-arbol" viewBox="0 0 64 64">
+        <circle class="vico-ring" cx="32" cy="32" r="29.5"></circle>
+        <circle class="vico-inner" cx="32" cy="32" r="26.5"></circle>
+        <path d="M18,52 H46" stroke="#1F2A22" stroke-width="1.3" stroke-linecap="round"></path>
+        <path d="M29.2,52 L29.6,37 H34.4 L34.8,52 Z" fill="#B5652A" fill-opacity="0.34"></path>
+        <path d="M29,52 C29.5,45 29.5,39 27,35 M35,52 C34.5,45 34.5,39 37,35" fill="none" stroke="#1F2A22" stroke-width="1.4" stroke-linecap="round"></path>
+        <path d="M32,12 C23,12 16,18 16,26 C13,28 13,35 18,38 C21,40 26,39.5 32,39.5 C38,39.5 43,40 46,38 C51,35 51,28 48,26 C48,18 41,12 32,12 Z" fill="#5E8C3A" fill-opacity="0.3" stroke="#1F2A22" stroke-width="1.4" stroke-linejoin="round"></path>
+        <path d="M33,14 C41,15 47,20 47,26 C50,28 50,34 45.5,37.5 C42,39 37,39 33,39 Z" fill="url(#vh-pat)"></path>
+        <circle cx="23.5" cy="24.5" r="2.6" fill="#D9962B" stroke="#1F2A22" stroke-width="1.05"></circle>
+        <circle cx="32.5" cy="20.5" r="2.6" fill="#B5652A" fill-opacity="0.85" stroke="#1F2A22" stroke-width="1.05"></circle>
+        <circle cx="40.5" cy="27" r="2.6" fill="#D9962B" stroke="#1F2A22" stroke-width="1.05"></circle>
+        <circle cx="27.5" cy="32.5" r="2.5" fill="#B5652A" fill-opacity="0.85" stroke="#1F2A22" stroke-width="1.05"></circle>
+      </symbol>
+
+      <symbol id="ico-vida-prensa" viewBox="0 0 64 64">
+        <circle class="vico-ring" cx="32" cy="32" r="29.5"></circle>
+        <circle class="vico-inner" cx="32" cy="32" r="26.5"></circle>
+        <rect x="16" y="15" width="4" height="35" rx="0.8" fill="#B5652A" fill-opacity="0.28" stroke="#1F2A22" stroke-width="1.3"></rect>
+        <rect x="44" y="15" width="4" height="35" rx="0.8" fill="#B5652A" fill-opacity="0.28" stroke="#1F2A22" stroke-width="1.3"></rect>
+        <rect x="13" y="14" width="38" height="4.8" rx="1" fill="#D9962B" fill-opacity="0.34" stroke="#1F2A22" stroke-width="1.35"></rect>
+        <rect x="30" y="18.8" width="4" height="12.5" fill="#FFFBF2" stroke="#1F2A22" stroke-width="1.2"></rect>
+        <path d="M30,21.5 L34,23 M30,25 L34,26.5 M30,28.5 L34,30" stroke="#1F2A22" stroke-width="0.85"></path>
+        <rect x="22" y="31.3" width="20" height="3.6" rx="0.8" fill="#FFFBF2" stroke="#1F2A22" stroke-width="1.25"></rect>
+        <rect x="23" y="34.9" width="18" height="11.5" fill="#D9962B" fill-opacity="0.26" stroke="#1F2A22" stroke-width="1.25"></rect>
+        <rect x="32" y="34.9" width="9" height="11.5" fill="url(#vh-pat)"></rect>
+        <path d="M26.6,35 V46.4 M30.2,35 V46.4 M33.8,35 V46.4 M37.4,35 V46.4" stroke="#1F2A22" stroke-width="0.8"></path>
+        <path d="M14,46.4 H50 V50 H34 L32,52.5 L30,50 H14 Z" fill="#FFFBF2" stroke="#1F2A22" stroke-width="1.3" stroke-linejoin="round"></path>
+      </symbol>
+
+      <symbol id="ico-vida-tonel" viewBox="0 0 64 64">
+        <circle class="vico-ring" cx="32" cy="32" r="29.5"></circle>
+        <circle class="vico-inner" cx="32" cy="32" r="26.5"></circle>
+        <polygon points="20,46 25,46 26,51 18.5,51" fill="#1F2A22" fill-opacity="0.32" stroke="#1F2A22" stroke-width="1.15" stroke-linejoin="round"></polygon>
+        <polygon points="39,46 44,46 45.5,51 38,51" fill="#1F2A22" fill-opacity="0.32" stroke="#1F2A22" stroke-width="1.15" stroke-linejoin="round"></polygon>
+        <path d="M18,20 C26,16.5 38,16.5 46,20 C51,27 51,39 46,46 C38,49.5 26,49.5 18,46 C13,39 13,27 18,20 Z" fill="#B5652A" fill-opacity="0.26" stroke="#1F2A22" stroke-width="1.45" stroke-linejoin="round"></path>
+        <path d="M32,17.4 C38,17.4 43,18.4 46,20 C51,27 51,39 46,46 C43,47.6 38,48.6 32,48.6 Z" fill="url(#vh-pat)"></path>
+        <path d="M22.5,18.4 C19.5,27 19.5,39 22.5,47.6 M41.5,18.4 C44.5,27 44.5,39 41.5,47.6" fill="none" stroke="#1F2A22" stroke-width="1.25"></path>
+        <path d="M15,27.5 H49 M14.5,33 H49.5 M15,38.5 H49" stroke="#1F2A22" stroke-width="0.75" opacity="0.65"></path>
+        <rect x="30.2" y="14.5" width="3.6" height="3.2" rx="0.8" fill="#D9962B" stroke="#1F2A22" stroke-width="1.1"></rect>
+      </symbol>
+
+      <symbol id="ico-vida-vasija" viewBox="0 0 64 64">
+        <circle class="vico-ring" cx="32" cy="32" r="29.5"></circle>
+        <circle class="vico-inner" cx="32" cy="32" r="26.5"></circle>
+        <ellipse cx="32" cy="51.5" rx="13" ry="2.2" fill="url(#vh-pat)" opacity="0.5"></ellipse>
+        <path d="M25,16 H39 L37,21 C44,24.5 47,31.5 46,39.5 C45,46.5 40,51 32,51 C24,51 19,46.5 18,39.5 C17,31.5 20,24.5 27,21 Z" fill="#FFFBF2" stroke="#1F2A22" stroke-width="1.45" stroke-linejoin="round"></path>
+        <path d="M19,36.5 Q32,38.5 45,36.5 C44.2,45 39.5,50.5 32,50.5 C24.5,50.5 19.8,45 19,36.5 Z" fill="#B5652A" fill-opacity="0.38"></path>
+        <path d="M32,21 L37,21 C44,24.5 47,31.5 46,39.5 C45,46.5 40,51 32,51 Z" fill="url(#vh-pat)"></path>
+        <ellipse cx="32" cy="16" rx="7.2" ry="2" fill="#F6F0E3" stroke="#1F2A22" stroke-width="1.25"></ellipse>
+        <path d="M18.5,27 C14,27 14,35 18.2,36 M45.5,27 C50,27 50,35 45.8,36" fill="none" stroke="#1F2A22" stroke-width="1.25" stroke-linecap="round"></path>
+      </symbol>
+
+      <symbol id="ico-vida-alambique" viewBox="0 0 64 64">
+        <circle class="vico-ring" cx="32" cy="32" r="29.5"></circle>
+        <circle class="vico-inner" cx="32" cy="32" r="26.5"></circle>
+        <path d="M15,49 H33" stroke="#1F2A22" stroke-width="1.35" stroke-linecap="round"></path>
+        <path d="M17,35 C15,35 14,43 17,48 H31 C34,43 33,35 31,35 Z" fill="#B5652A" fill-opacity="0.35" stroke="#1F2A22" stroke-width="1.4" stroke-linejoin="round"></path>
+        <path d="M24,35 H31 C34,43 33,35 31,48 H24 Z" fill="url(#vh-pat)"></path>
+        <path d="M19.5,35 C17,30 19,24 24,23 C29,24 31,30 28.5,35 Z" fill="#D9962B" fill-opacity="0.36" stroke="#1F2A22" stroke-width="1.35" stroke-linejoin="round"></path>
+        <path d="M24,23 C24,16 39,15 43,24" fill="none" stroke="#1F2A22" stroke-width="1.6" stroke-linecap="round"></path>
+        <rect x="38" y="24" width="12" height="21" rx="1.5" fill="#FFFBF2" stroke="#1F2A22" stroke-width="1.35"></rect>
+        <path d="M40.5,28.5 L47.5,31 L40.5,34 L47.5,36.8 L40.5,39.8" fill="none" stroke="#8A4A1C" stroke-width="1.05" stroke-linecap="round" stroke-linejoin="round"></path>
+        <path d="M39,45 V49 M49,45 V49 M50,41 H53" stroke="#1F2A22" stroke-width="1.2" stroke-linecap="round"></path>
+        <circle cx="53" cy="45.5" r="1.4" fill="#D9962B" stroke="#1F2A22" stroke-width="0.9"></circle>
+      </symbol>
+    </defs>
+  </svg>
+
   <header class="site-header">
     <div class="wrap header-inner">
       <a class="brand" href="index.html">
@@ -51,16 +126,16 @@
       </a>
 
       <nav class="site-nav" aria-label="Navegación principal">
-        <a href="#que-es">Qué es</a>
-        <a href="#manzana">La manzana</a>
+        <a href="#manzana">Las vidas</a>
         <a href="#gijon">Gijón</a>
         <a href="#mundo">El mundo</a>
-        <a href="#temas">Temas</a>
+        <a href="#ficha">Las fichas</a>
+        <a href="#preparando">Lo que viene</a>
         <a href="#contacto">Contacto</a>
       </nav>
 
       <div class="header-actions">
-        <a class="btn btn-primary btn-sm header-cta" href="mailto:contacto@lasidra.es">Escríbenos</a>
+        <a class="btn btn-primary btn-sm header-cta" href="mailto:contacto@lasidra.es?subject=Av%C3%ADsame%20cuando%20salga%20lasidra.es">Avísame</a>
         <button
           class="menu-toggle"
           type="button"
@@ -81,21 +156,20 @@
   <nav class="mobile-menu" id="menu-movil" aria-label="Navegación móvil" hidden>
     <div class="mobile-menu-inner">
       <ul class="mobile-menu-list">
-        <li><a href="#que-es">Qué es</a></li>
-        <li><a href="#manzana">La manzana</a></li>
+        <li><a href="#manzana">Las vidas</a></li>
         <li><a href="#gijon">Gijón</a></li>
         <li><a href="#mundo">El mundo</a></li>
-        <li><a href="#temas">Temas</a></li>
+        <li><a href="#ficha">Las fichas</a></li>
+        <li><a href="#preparando">Lo que viene</a></li>
         <li><a href="#contacto">Contacto</a></li>
       </ul>
-      <a class="btn btn-primary mobile-menu-cta" href="mailto:contacto@lasidra.es">Escríbenos</a>
+      <a class="btn btn-primary mobile-menu-cta" href="mailto:contacto@lasidra.es?subject=Av%C3%ADsame%20cuando%20salga%20lasidra.es">Avísame</a>
     </div>
   </nav>
 
   <main id="contenido">
-    <!-- Hero -->
+    <!-- 1. Hero -->
     <section class="hero" aria-labelledby="hero-titulo">
-      <!-- Textura de papel con feTurbulence estático -->
       <svg class="paper-grain" aria-hidden="true" focusable="false">
         <filter id="papel-textura">
           <feTurbulence type="fractalNoise" baseFrequency="0.72" numOctaves="3" stitchTiles="stitch" seed="14"></feTurbulence>
@@ -104,7 +178,6 @@
         <rect width="100%" height="100%" filter="url(#papel-textura)"></rect>
       </svg>
 
-      <!-- Burbujas finas de sidra (máximo 10, pausadas fuera de pantalla) -->
       <div class="hero-bubbles" aria-hidden="true">
         <span class="bubble b1"></span>
         <span class="bubble b2"></span>
@@ -121,52 +194,32 @@
       <div class="wrap hero-grid">
         <div class="hero-copy">
           <h1 id="hero-titulo" class="hero-title" data-hero-title>La sidra del mundo, contada desde <span class="accent-grad">Gijón</span></h1>
-          <p class="hero-lead">Divulgación con fuentes, para quien empieza y para quien quiere profundizar.</p>
+          <p class="hero-lead">Una obra de consulta sobre la sidra, con fuentes y por niveles: para quien empieza y para quien quiere profundizar.</p>
           <div class="hero-actions">
-            <a class="btn btn-primary" href="#que-es">Qué vas a encontrar</a>
-            <a class="btn btn-secondary" href="mailto:contacto@lasidra.es">Escríbenos</a>
+            <a class="btn btn-primary" href="#ficha">Así será cada ficha</a>
+            <a class="btn btn-secondary" href="mailto:contacto@lasidra.es?subject=Av%C3%ADsame%20cuando%20salga%20lasidra.es">Avísame cuando salga</a>
           </div>
         </div>
 
-        <figure class="hero-plate reveal-plate">
-          <img
-            src="img/hero-grabado.svg"
-            alt="Grabado de una manzana con su hoja junto a un vaso de sidra"
-            width="560"
-            height="440"
-            fetchpriority="high"
-            decoding="async"
-          >
+        <figure class="hero-plate">
+          <div class="hero-plate-frame">
+            <img
+              src="img/escena-pomarada.webp"
+              srcset="img/escena-pomarada-800.webp 800w, img/escena-pomarada.webp 1200w"
+              sizes="(min-width: 900px) 540px, calc(100vw - 2.5rem)"
+              alt="Pomarada con manzanos cargados de fruta y un hórreo al fondo, en estilo de grabado coloreado"
+              width="1200"
+              height="800"
+              fetchpriority="high"
+              decoding="async"
+            >
+          </div>
+          <figcaption class="ai-caption">Ilustración generada con IA</figcaption>
         </figure>
       </div>
     </section>
 
-    <!-- 3. Qué es lasidra.es -->
-    <section id="que-es" class="section section-manifesto" aria-labelledby="titulo-que-es">
-      <div class="wrap manifesto-layout">
-        <div class="manifesto-intro reveal-item">
-          <h2 id="titulo-que-es">Qué es lasidra.es</h2>
-          <p class="section-lead">Una obra de consulta sobre la sidra, hecha para leerse con calma.</p>
-        </div>
-
-        <dl class="manifesto-list">
-          <div class="manifesto-row reveal-item" style="--stagger: 0ms">
-            <dt>Con fuentes.</dt>
-            <dd>Cada dato llevará su origen y su fecha, para que puedas comprobarlo.</dd>
-          </div>
-          <div class="manifesto-row reveal-item" style="--stagger: 60ms">
-            <dt>Por niveles.</dt>
-            <dd>Primero, una explicación sencilla. Si quieres más, una segunda capa llamada <span class="accent-grad">Profundiza</span>.</dd>
-          </div>
-          <div class="manifesto-row reveal-item" style="--stagger: 110ms">
-            <dt>Desde Gijón al mundo.</dt>
-            <dd>Partimos de lo que tenemos cerca para entender cómo se hace y se vive la sidra en otros lugares.</dd>
-          </div>
-        </dl>
-      </div>
-    </section>
-
-    <!-- 4. Las vidas de la manzana (pieza principal) -->
+    <!-- 2. Las vidas de la manzana: la infografía estrella -->
     <section id="manzana" class="section section-vidas" aria-labelledby="titulo-manzana">
       <div class="wrap">
         <div class="section-header reveal-item">
@@ -175,48 +228,73 @@
         </div>
 
         <div class="vidas-stage" data-vidas>
-          <!-- Columna izquierda en escritorio: línea guía SVG con bifurcación + pasos -->
-          <div class="vidas-track-wrap">
-            <!-- Línea guía SVG para escritorio: tronco 1->2->3 y bifurcación desde Sidra (3) hacia Vinagre (4) y Destilado (5) -->
-            <svg class="vidas-guide" viewBox="0 0 120 760" width="120" height="760" preserveAspectRatio="none" aria-hidden="true" focusable="false">
-              <!-- Trazado base tenue -->
-              <g class="guide-base" fill="none" stroke-width="2" stroke-linecap="round">
-                <path d="M26,40 L26,200 L26,360"></path>
-                <path d="M26,360 C26,430 26,465 26,535"></path>
-                <path d="M26,360 C72,410 92,475 92,555 C92,625 60,670 26,705"></path>
+          <div class="vidas-track-wrap" data-vidas-track>
+            <!-- Esquema SVG principal en escritorio: árbol -> prensa -> tonel y bifurcación real en Y hacia vasija y alambique -->
+            <svg
+              class="vidas-guide"
+              viewBox="0 0 600 720"
+              width="600"
+              height="720"
+              role="img"
+              aria-label="Esquema del recorrido de la manzana: del árbol al mosto y a la sidra, y de la sidra al vinagre o al destilado"
+            >
+              <g class="guide-base" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                <path data-base-trunk d="M54,60 L54,210 L54,365"></path>
+                <path data-base-vinagre d="M54,365 C54,445 145,455 145,525"></path>
+                <path data-base-destilado d="M54,365 C54,445 445,455 445,525"></path>
               </g>
-              <!-- Trazado activo que se dibuja con el scroll / paso -->
-              <g class="guide-active" fill="none" stroke-width="2.6" stroke-linecap="round">
-                <path class="guide-trunk" d="M26,40 L26,200 L26,360"></path>
-                <path class="guide-branch-vinagre" d="M26,360 C26,430 26,465 26,535"></path>
-                <path class="guide-branch-destilado" d="M26,360 C72,410 92,475 92,555 C92,625 60,670 26,705"></path>
+              <g class="guide-active" fill="none" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round">
+                <path class="guide-trunk" d="M54,60 L54,210 L54,365"></path>
+                <path class="guide-branch-vinagre" d="M54,365 C54,445 145,455 145,525"></path>
+                <path class="guide-branch-destilado" d="M54,365 C54,445 445,455 445,525"></path>
               </g>
-              <!-- Nodos -->
-              <circle class="guide-node" data-node="0" cx="26" cy="40" r="6"></circle>
-              <circle class="guide-node" data-node="1" cx="26" cy="200" r="6"></circle>
-              <circle class="guide-node" data-node="2" cx="26" cy="360" r="7"></circle>
-              <circle class="guide-node" data-node="3" cx="26" cy="535" r="6"></circle>
-              <circle class="guide-node" data-node="4" cx="26" cy="705" r="6"></circle>
+              <circle class="guide-node is-reached is-current" data-node="0" cx="54" cy="60" r="6"></circle>
+              <circle class="guide-node" data-node="1" cx="54" cy="210" r="6"></circle>
+              <circle class="guide-node" data-node="2" cx="54" cy="365" r="7"></circle>
+              <circle class="guide-node" data-node="3" cx="145" cy="525" r="6"></circle>
+              <circle class="guide-node" data-node="4" cx="445" cy="525" r="6"></circle>
             </svg>
 
-            <!-- Mini diagrama de bifurcación para móvil -->
-            <svg class="vidas-branch-mobile" viewBox="0 0 320 56" width="320" height="56" aria-hidden="true" focusable="false">
-              <g fill="none" stroke-width="1.8" stroke-linecap="round">
-                <path class="mguide-line" d="M24,28 L104,28 L184,28"></path>
-                <path class="mguide-line mguide-vinagre" d="M184,28 C218,28 228,14 274,14"></path>
-                <path class="mguide-line mguide-destilado" d="M184,28 C218,28 228,42 274,42"></path>
+            <!-- Esquema SVG compacto con los 5 iconos de grabado arriba como indicador en móvil -->
+            <svg
+              class="vidas-branch-mobile"
+              viewBox="0 0 340 108"
+              width="340"
+              height="108"
+              role="img"
+              aria-label="Esquema del recorrido de la manzana: del árbol al mosto y a la sidra, y de la sidra al vinagre o al destilado"
+            >
+              <g fill="none" stroke-width="2.2" stroke-linecap="round">
+                <path class="mguide-line" d="M32,54 L108,54 L184,54"></path>
+                <path class="mguide-line mguide-vinagre" d="M184,54 C232,54 244,24 298,24"></path>
+                <path class="mguide-line mguide-destilado" d="M184,54 C232,54 244,84 298,84"></path>
               </g>
-              <circle class="mguide-dot" data-mnode="0" cx="24" cy="28" r="5"></circle>
-              <circle class="mguide-dot" data-mnode="1" cx="104" cy="28" r="5"></circle>
-              <circle class="mguide-dot" data-mnode="2" cx="184" cy="28" r="6"></circle>
-              <circle class="mguide-dot" data-mnode="3" cx="274" cy="14" r="5"></circle>
-              <circle class="mguide-dot" data-mnode="4" cx="274" cy="42" r="5"></circle>
+              <g class="mguide-icon is-reached is-current" data-mnode="0" transform="translate(12, 34)">
+                <use href="#ico-vida-arbol" width="40" height="40"></use>
+              </g>
+              <g class="mguide-icon" data-mnode="1" transform="translate(88, 34)">
+                <use href="#ico-vida-prensa" width="40" height="40"></use>
+              </g>
+              <g class="mguide-icon" data-mnode="2" transform="translate(164, 34)">
+                <use href="#ico-vida-tonel" width="40" height="40"></use>
+              </g>
+              <g class="mguide-icon" data-mnode="3" transform="translate(278, 4)">
+                <use href="#ico-vida-vasija" width="40" height="40"></use>
+              </g>
+              <g class="mguide-icon" data-mnode="4" transform="translate(278, 64)">
+                <use href="#ico-vida-alambique" width="40" height="40"></use>
+              </g>
             </svg>
 
             <ol class="vidas-steps" data-vidas-list>
-              <li class="vida-step is-active" data-step="0" data-branch="tronco">
+              <li class="vida-step is-active is-reached" data-step="0" data-branch="tronco">
                 <button class="vida-trigger" type="button" aria-pressed="true" data-step-btn="0">
-                  <span class="vida-num" aria-hidden="true">1</span>
+                  <span class="vida-icon-wrap" data-step-icon="0" aria-hidden="true">
+                    <svg class="vida-icon" viewBox="0 0 64 64" width="58" height="58">
+                      <use href="#ico-vida-arbol"></use>
+                    </svg>
+                    <span class="vida-num">1</span>
+                  </span>
                   <span class="vida-body">
                     <span class="vida-media-inline">
                       <img src="img/vida-manzana.svg" alt="Grabado botánico de una manzana en la rama del manzano con hojas" width="380" height="360" decoding="async">
@@ -229,7 +307,12 @@
 
               <li class="vida-step" data-step="1" data-branch="tronco">
                 <button class="vida-trigger" type="button" aria-pressed="false" data-step-btn="1">
-                  <span class="vida-num" aria-hidden="true">2</span>
+                  <span class="vida-icon-wrap" data-step-icon="1" aria-hidden="true">
+                    <svg class="vida-icon" viewBox="0 0 64 64" width="58" height="58">
+                      <use href="#ico-vida-prensa"></use>
+                    </svg>
+                    <span class="vida-num">2</span>
+                  </span>
                   <span class="vida-body">
                     <span class="vida-media-inline">
                       <img src="img/vida-mosto.svg" alt="Grabado de un corte de manzana con gotas cayendo a un cuenco de mosto" width="380" height="360" decoding="async">
@@ -242,7 +325,12 @@
 
               <li class="vida-step" data-step="2" data-branch="nudo">
                 <button class="vida-trigger" type="button" aria-pressed="false" data-step-btn="2">
-                  <span class="vida-num" aria-hidden="true">3</span>
+                  <span class="vida-icon-wrap" data-step-icon="2" aria-hidden="true">
+                    <svg class="vida-icon" viewBox="0 0 64 64" width="58" height="58">
+                      <use href="#ico-vida-tonel"></use>
+                    </svg>
+                    <span class="vida-num">3</span>
+                  </span>
                   <span class="vida-body">
                     <span class="vida-media-inline">
                       <img src="img/vida-sidra.svg" alt="Grabado de una botella de sidra sin etiqueta junto a un vaso ancho con sidra en el fondo" width="380" height="360" decoding="async">
@@ -255,7 +343,12 @@
 
               <li class="vida-step vida-branch-a" data-step="3" data-branch="vinagre">
                 <button class="vida-trigger" type="button" aria-pressed="false" data-step-btn="3">
-                  <span class="vida-num" aria-hidden="true">4</span>
+                  <span class="vida-icon-wrap" data-step-icon="3" aria-hidden="true">
+                    <svg class="vida-icon" viewBox="0 0 64 64" width="58" height="58">
+                      <use href="#ico-vida-vasija"></use>
+                    </svg>
+                    <span class="vida-num">4</span>
+                  </span>
                   <span class="vida-body">
                     <span class="vida-media-inline">
                       <img src="img/vida-vinagre.svg" alt="Grabado de una garrafa abierta con vinagre de sidra y un corcho al lado" width="380" height="360" decoding="async">
@@ -268,7 +361,12 @@
 
               <li class="vida-step vida-branch-b" data-step="4" data-branch="destilado">
                 <button class="vida-trigger" type="button" aria-pressed="false" data-step-btn="4">
-                  <span class="vida-num" aria-hidden="true">5</span>
+                  <span class="vida-icon-wrap" data-step-icon="4" aria-hidden="true">
+                    <svg class="vida-icon" viewBox="0 0 64 64" width="58" height="58">
+                      <use href="#ico-vida-alambique"></use>
+                    </svg>
+                    <span class="vida-num">5</span>
+                  </span>
                   <span class="vida-body">
                     <span class="vida-media-inline">
                       <img src="img/vida-destilado.svg" alt="Grabado de un alambique sencillo de cobre destilando sidra gota a gota" width="380" height="360" decoding="async">
@@ -286,7 +384,6 @@
             </div>
           </div>
 
-          <!-- Columna derecha sticky en escritorio: lámina con fundido cruzado y blur suave -->
           <div class="vidas-plate-col" aria-hidden="true">
             <div class="vidas-plate-frame reveal-plate">
               <div class="vidas-plate-stack">
@@ -309,226 +406,569 @@
       </div>
     </section>
 
-    <!-- 5. Gijón -->
+    <!-- 3. Gijón: composición de libro ilustrado asimétrica (dos y dos desplazadas, 7/5 y 5/7) -->
     <section id="gijon" class="section section-gijon" aria-labelledby="titulo-gijon">
-      <div class="wrap gijon-layout">
-        <div class="gijon-plate-wrap reveal-plate">
-          <img
-            src="img/vaso-escanciado.svg"
-            alt="Grabado de un chorro de sidra rompiendo contra la pared interior de un vaso ancho inclinado"
-            width="360"
-            height="400"
-            decoding="async"
-          >
+      <div class="wrap">
+        <div class="section-header reveal-item">
+          <h2 id="titulo-gijon"><span class="accent-grad">Gijón</span>, capital urbana, industrial y festiva de la sidra</h2>
+          <p class="section-lead">Aquí la sidra forma parte de la calle, del trabajo y de la celebración.</p>
         </div>
 
-        <div class="gijon-content">
-          <div class="reveal-item">
-            <h2 id="titulo-gijon"><span class="accent-grad">Gijón</span>, capital urbana, industrial y festiva de la sidra</h2>
-            <p class="section-lead">Aquí la sidra forma parte de la calle, del trabajo y de la celebración.</p>
-          </div>
-
-          <ul class="gijon-grid">
-            <li class="gijon-item reveal-item" style="--stagger: 0ms">
+        <ul class="gijon-spread">
+          <li class="gijon-plate-card gijon-plate-wide reveal-item" style="--stagger: 0ms">
+            <figure class="gijon-figure">
+              <div class="gijon-img-frame">
+                <img
+                  src="img/escena-chigre.webp"
+                  srcset="img/escena-chigre-560.webp 560w, img/escena-chigre.webp 1000w"
+                  sizes="(min-width: 900px) 620px, calc(100vw - 2.5rem)"
+                  alt="Interior de un chigre con barricas, mostrador de madera y gente conversando"
+                  width="1000"
+                  height="1000"
+                  loading="lazy"
+                  decoding="async"
+                >
+              </div>
+              <figcaption class="ai-caption">Ilustración generada con IA</figcaption>
+            </figure>
+            <div class="gijon-card-copy">
               <h3>El chigre.</h3>
               <p>El local donde se sirve sidra y se conversa alrededor de ella.</p>
-            </li>
-            <li class="gijon-item reveal-item" style="--stagger: 55ms">
+            </div>
+          </li>
+
+          <li class="gijon-plate-card gijon-plate-narrow gijon-offset-down reveal-item" style="--stagger: 65ms">
+            <figure class="gijon-figure">
+              <div class="gijon-img-frame">
+                <img
+                  src="img/escena-espicha.webp"
+                  srcset="img/escena-espicha-560.webp 560w, img/escena-espicha.webp 1000w"
+                  sizes="(min-width: 900px) 440px, calc(100vw - 2.5rem)"
+                  alt="Mesa larga junto a unas barricas, con comida para compartir"
+                  width="1000"
+                  height="1000"
+                  loading="lazy"
+                  decoding="async"
+                >
+              </div>
+              <figcaption class="ai-caption">Ilustración generada con IA</figcaption>
+            </figure>
+            <div class="gijon-card-copy">
               <h3>La espicha.</h3>
               <p>Una reunión en torno a la sidra y la comida compartida.</p>
-            </li>
-            <li class="gijon-item reveal-item" style="--stagger: 95ms">
+            </div>
+          </li>
+
+          <li class="gijon-plate-card gijon-plate-narrow reveal-item" style="--stagger: 45ms">
+            <figure class="gijon-figure">
+              <div class="gijon-img-frame">
+                <img
+                  src="img/escena-escanciado.webp"
+                  srcset="img/escena-escanciado-560.webp 560w, img/escena-escanciado.webp 1000w"
+                  sizes="(min-width: 900px) 440px, calc(100vw - 2.5rem)"
+                  alt="Escanciador con la botella en alto y el vaso abajo, mientras cae el chorro de sidra"
+                  width="1000"
+                  height="1000"
+                  loading="lazy"
+                  decoding="async"
+                >
+              </div>
+              <figcaption class="ai-caption">Ilustración generada con IA</figcaption>
+            </figure>
+            <div class="gijon-card-copy">
               <h3>El escanciado.</h3>
               <p>El gesto de verter la sidra desde lo alto para que rompa contra el vaso.</p>
-            </li>
-            <li class="gijon-item reveal-item" style="--stagger: 130ms">
+            </div>
+          </li>
+
+          <li class="gijon-plate-card gijon-plate-wide gijon-offset-up reveal-item" style="--stagger: 95ms">
+            <figure class="gijon-figure">
+              <div class="gijon-img-frame">
+                <img
+                  src="img/escena-fiestas.webp"
+                  srcset="img/escena-fiestas-560.webp 560w, img/escena-fiestas.webp 1000w"
+                  sizes="(min-width: 900px) 620px, calc(100vw - 2.5rem)"
+                  alt="Calle en fiestas con banderines y gente reunida"
+                  width="1000"
+                  height="1000"
+                  loading="lazy"
+                  decoding="async"
+                >
+              </div>
+              <figcaption class="ai-caption">Ilustración generada con IA</figcaption>
+            </figure>
+            <div class="gijon-card-copy">
               <h3>Las fiestas.</h3>
               <p>Los días en que la sidra sale a la calle y reúne a la ciudad.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 4. La sidra en el mundo -->
+    <section id="mundo" class="section section-mundo" aria-labelledby="titulo-mundo">
+      <div class="wrap">
+        <div class="section-header reveal-item">
+          <h2 id="titulo-mundo">La sidra en el mundo</h2>
+          <p class="section-lead">Catorce regiones para empezar, y Gijón como punto de partida. Estamos preparando un mapa con cada una.</p>
+        </div>
+
+        <div class="mapa-diptych" data-mapa>
+          <!-- Mapa mundial Natural Earth 1:110m Equal Earth -->
+          <div class="mapa-panel mapa-panel-world">
+            <div class="mapa-canvas mapa-canvas-world">
+              <img
+                src="img/mapa-mundo.svg"
+                alt="Mapa del mundo con las catorce regiones sidreras que preparamos y Gijón como punto de partida"
+                width="880"
+                height="440"
+                decoding="async"
+              >
+              <svg class="mapa-overlay-svg" viewBox="0 0 880 440" aria-hidden="true" focusable="false">
+                <!-- Marco punteado señalando el recuadro ampliado de Europa occidental -->
+                <rect x="399" y="76" width="66" height="45" rx="3" fill="rgba(217, 150, 43, 0.1)" stroke="#8A4A1C" stroke-width="1.3" stroke-dasharray="3.5 2.5"></rect>
+                <!-- Líneas guía para etiquetas americanas -->
+                <g stroke="#1F2A22" stroke-width="1.1" stroke-opacity="0.7" fill="none">
+                  <path d="M281.5,101.9 L298,84"></path>
+                  <path d="M217,121.5 L158,154"></path>
+                  <path d="M268.8,351.3 L228,340"></path>
+                  <path d="M282.9,358.4 L322,370"></path>
+                </g>
+                <!-- Gijón primero, con pulso único al entrar en pantalla -->
+                <g class="map-pt map-pt-gijon" style="--pt-delay: 0ms" transform="translate(412, 110.5)">
+                  <circle class="gijon-pulse" cx="0" cy="0" r="10"></circle>
+                  <polygon points="0,-6.5 1.8,-2 6.5,-1.8 2.8,1.2 4,5.8 0,3.2 -4,5.8 -2.8,1.2 -6.5,-1.8 -1.8,-2" fill="#D9962B" stroke="#1F2A22" stroke-width="1.1"></polygon>
+                </g>
+                <!-- Catorce regiones escalonadas -->
+                <circle class="map-pt" style="--pt-delay: 65ms" cx="411.3" cy="111.1" r="3.2"></circle>
+                <circle class="map-pt" style="--pt-delay: 105ms" cx="418.2" cy="111.9" r="3.2"></circle>
+                <circle class="map-pt" style="--pt-delay: 145ms" cx="407" cy="112.5" r="3.2"></circle>
+                <circle class="map-pt" style="--pt-delay: 185ms" cx="418.4" cy="98.3" r="3.2"></circle>
+                <circle class="map-pt" style="--pt-delay: 220ms" cx="424.6" cy="96.3" r="3.2"></circle>
+                <circle class="map-pt" style="--pt-delay: 255ms" cx="420.8" cy="88.9" r="3.2"></circle>
+                <circle class="map-pt" style="--pt-delay: 290ms" cx="417.4" cy="88.2" r="3.2"></circle>
+                <circle class="map-pt" style="--pt-delay: 320ms" cx="409.8" cy="86" r="3.2"></circle>
+                <circle class="map-pt" style="--pt-delay: 350ms" cx="441.9" cy="92.3" r="3.2"></circle>
+                <circle class="map-pt" style="--pt-delay: 380ms" cx="454.7" cy="94.3" r="3.2"></circle>
+                <circle class="map-pt" style="--pt-delay: 415ms" cx="281.5" cy="101.9" r="4.2"></circle>
+                <circle class="map-pt" style="--pt-delay: 450ms" cx="217" cy="121.5" r="4.2"></circle>
+                <circle class="map-pt" style="--pt-delay: 485ms" cx="268.8" cy="351.3" r="4.2"></circle>
+                <circle class="map-pt" style="--pt-delay: 520ms" cx="282.9" cy="358.4" r="4.2"></circle>
+              </svg>
+
+              <div class="mapa-labels" aria-hidden="true">
+                <span class="map-label" style="--lx: 34.2%; --ly: 17.5%">Quebec</span>
+                <span class="map-label" style="--lx: 4.5%; --ly: 37.5%">Estados Unidos</span>
+                <span class="map-label map-label-right" style="--lx: 25.5%; --ly: 76.5%">Chile</span>
+                <span class="map-label" style="--lx: 37%; --ly: 84.5%">Argentina</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Recuadro ampliado de Europa occidental -->
+          <div class="mapa-panel mapa-panel-europa">
+            <div class="mapa-canvas mapa-canvas-europa">
+              <img
+                src="img/mapa-europa.svg"
+                alt=""
+                width="540"
+                height="440"
+                decoding="async"
+              >
+              <svg class="mapa-overlay-svg" viewBox="0 0 540 440" aria-hidden="true" focusable="false">
+                <!-- Líneas finas de llamada para evitar cualquier solape incluso a 360 px -->
+                <g stroke="#1F2A22" stroke-width="1.05" stroke-opacity="0.72" fill="none">
+                  <path d="M120.5,313.2 L126,274"></path>
+                  <path d="M114.6,318.4 L144,364"></path>
+                  <path d="M81.1,329.2 L58,366"></path>
+                  <path d="M170.6,324.9 L224,330"></path>
+                  <path d="M168.9,215.6 L112,226"></path>
+                  <path d="M218.5,199.4 L256,204"></path>
+                  <path d="M96,116.7 L80,86"></path>
+                  <path d="M157.9,134 L106,154"></path>
+                  <path d="M185.5,139.8 L208,96"></path>
+                  <path d="M356.4,167.3 L356.4,142"></path>
+                  <path d="M459.3,183.3 L459.3,212"></path>
+                </g>
+
+                <!-- Gijón es una estrella destacada; Asturias, un punto a su lado -->
+                <g class="map-pt map-pt-gijon" style="--pt-delay: 0ms" transform="translate(120.5, 313.2)">
+                  <circle class="gijon-pulse" cx="0" cy="0" r="14"></circle>
+                  <polygon points="0,-8.5 2.4,-2.6 8.6,-2.4 3.6,1.6 5.3,7.8 0,4.3 -5.3,7.8 -3.6,1.6 -8.6,-2.4 -2.4,-2.6" fill="#D9962B" stroke="#1F2A22" stroke-width="1.3"></polygon>
+                </g>
+
+                <circle class="map-pt" style="--pt-delay: 65ms" cx="114.6" cy="318.4" r="4.3"></circle>
+                <circle class="map-pt" style="--pt-delay: 105ms" cx="170.6" cy="324.9" r="4.6"></circle>
+                <circle class="map-pt" style="--pt-delay: 145ms" cx="81.1" cy="329.2" r="4.6"></circle>
+                <circle class="map-pt" style="--pt-delay: 185ms" cx="168.9" cy="215.6" r="4.6"></circle>
+                <circle class="map-pt" style="--pt-delay: 220ms" cx="218.5" cy="199.4" r="4.6"></circle>
+                <circle class="map-pt" style="--pt-delay: 255ms" cx="185.5" cy="139.8" r="4.6"></circle>
+                <circle class="map-pt" style="--pt-delay: 290ms" cx="157.9" cy="134" r="4.6"></circle>
+                <circle class="map-pt" style="--pt-delay: 320ms" cx="96" cy="116.7" r="4.6"></circle>
+                <circle class="map-pt" style="--pt-delay: 350ms" cx="356.4" cy="167.3" r="4.6"></circle>
+                <circle class="map-pt" style="--pt-delay: 380ms" cx="459.3" cy="183.3" r="4.6"></circle>
+              </svg>
+
+              <div class="mapa-labels" aria-hidden="true">
+                <span class="map-label map-label-center" style="--lx: 15%; --ly: 17%">Irlanda</span>
+                <span class="map-label map-label-right" style="--lx: 19%; --ly: 35%">Gales</span>
+                <span class="map-label" style="--lx: 36.5%; --ly: 20%">Inglaterra</span>
+                <span class="map-label map-label-right" style="--lx: 20.2%; --ly: 51.5%">Bretaña</span>
+                <span class="map-label" style="--lx: 48%; --ly: 46.2%">Normandía</span>
+                <span class="map-label map-label-center" style="--lx: 66%; --ly: 29.5%">Hesse</span>
+                <span class="map-label map-label-center" style="--lx: 84%; --ly: 51%">Chequia</span>
+                <span class="map-label map-label-gijon map-label-center" style="--lx: 24%; --ly: 59.8%">Gijón</span>
+                <span class="map-label map-label-center" style="--lx: 11%; --ly: 86%">Galicia</span>
+                <span class="map-label" style="--lx: 27%; --ly: 84.5%">Asturias</span>
+                <span class="map-label" style="--lx: 42%; --ly: 75%">País Vasco</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <p class="mapa-meta">
+          <span>Situación aproximada.</span>
+          <span aria-hidden="true">·</span>
+          <span>Mapa base: Natural Earth</span>
+        </p>
+
+        <ul class="regiones-leyenda" aria-label="Leyenda de regiones">
+          <li>Asturias</li>
+          <li>País Vasco</li>
+          <li>Galicia</li>
+          <li>Normandía</li>
+          <li>Bretaña</li>
+          <li>Inglaterra</li>
+          <li>Gales</li>
+          <li>Irlanda</li>
+          <li>Hesse</li>
+          <li>Quebec</li>
+          <li>Estados Unidos</li>
+          <li>Argentina</li>
+          <li>Chile</li>
+          <li>Chequia</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 5. Así será cada ficha -->
+    <section id="ficha" class="section section-ficha" aria-labelledby="titulo-ficha">
+      <div class="wrap">
+        <div class="section-header reveal-item">
+          <h2 id="titulo-ficha">Así será cada ficha</h2>
+          <p class="section-lead">Cada tema tendrá una explicación sencilla y, si quieres más, una capa llamada <span class="accent-grad">Profundiza</span>. Este es el esqueleto, todavía sin contenido.</p>
+        </div>
+
+        <div class="ficha-diagram" data-ficha-diagram>
+          <!-- Ficha de ejemplo tipo página de enciclopedia (único objeto con inclinación máx. 3° en puntero fino) -->
+          <article class="ficha-sheet" data-tilt aria-labelledby="ficha-ejemplo-titulo">
+            <div class="ficha-sheet-head">
+              <span class="ficha-tag">Ficha de ejemplo</span>
+              <span class="ficha-flourish" aria-hidden="true"></span>
+            </div>
+
+            <h3 id="ficha-ejemplo-titulo" class="ficha-title">El escanciado</h3>
+
+            <div class="ficha-part" data-ficha-part="explicacion">
+              <p class="ficha-summary">El gesto de verter la sidra desde lo alto para que rompa contra el vaso.</p>
+            </div>
+
+            <div class="ficha-part ficha-profundiza-block" data-ficha-part="profundiza">
+              <button
+                class="btn btn-secondary btn-sm ficha-toggle"
+                type="button"
+                aria-expanded="false"
+                aria-controls="capa-profundiza"
+                data-ficha-toggle
+              >
+                <span class="ficha-toggle-chevron" aria-hidden="true"></span>
+                <span>Profundiza</span>
+              </button>
+
+              <div class="ficha-deep" id="capa-profundiza" hidden>
+                <div class="ficha-deep-inner">
+                  <p class="ficha-deep-copy">Aquí irá la explicación ampliada, con sus fuentes.</p>
+                  <div class="ficha-skeleton-lines" aria-hidden="true">
+                    <span class="skel-bar skel-line-1"></span>
+                    <span class="skel-bar skel-line-2"></span>
+                    <span class="skel-bar skel-line-3"></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <dl class="ficha-ledger">
+              <div class="ficha-ledger-row" data-ficha-part="fuente-fecha">
+                <dt>Fuente</dt>
+                <dd><span class="skel-bar skel-w-lg" aria-hidden="true"></span></dd>
+              </div>
+              <div class="ficha-ledger-row">
+                <dt>Fecha</dt>
+                <dd><span class="skel-bar skel-w-sm" aria-hidden="true"></span></dd>
+              </div>
+
+              <div class="ficha-ledger-row" data-ficha-part="fiabilidad">
+                <dt>Fiabilidad</dt>
+                <dd>
+                  <span class="reliability-stamp" role="img" aria-label="Sello A, B o C sin ninguna letra marcada">
+                    <span class="stamp-cell">A</span>
+                    <span class="stamp-cell">B</span>
+                    <span class="stamp-cell">C</span>
+                  </span>
+                </dd>
+              </div>
+
+              <div class="ficha-ledger-row" data-ficha-part="tipo">
+                <dt>Tipo</dt>
+                <dd><span class="skel-bar skel-w-md" aria-hidden="true"></span></dd>
+              </div>
+            </dl>
+          </article>
+
+          <!-- Líneas finas dibujadas con punto que señalan cada parte en escritorio -->
+          <svg class="ficha-leaders-svg" data-ficha-svg aria-hidden="true" focusable="false"></svg>
+
+          <!-- Anotaciones editoriales -->
+          <ul class="ficha-annotations">
+            <li class="ficha-note" data-ficha-note="explicacion">
+              <span class="ficha-note-pin" aria-hidden="true"></span>
+              <div>
+                <strong>Explicación sencilla.</strong>
+                <span>Para quien empieza.</span>
+              </div>
+            </li>
+            <li class="ficha-note" data-ficha-note="profundiza">
+              <span class="ficha-note-pin" aria-hidden="true"></span>
+              <div>
+                <strong>Profundiza.</strong>
+                <span>La capa para quien quiere más.</span>
+              </div>
+            </li>
+            <li class="ficha-note" data-ficha-note="fuente-fecha">
+              <span class="ficha-note-pin" aria-hidden="true"></span>
+              <div>
+                <strong>Fuente y fecha.</strong>
+                <span>Cada dato llevará su enlace y su fecha.</span>
+              </div>
+            </li>
+            <li class="ficha-note" data-ficha-note="fiabilidad">
+              <span class="ficha-note-pin" aria-hidden="true"></span>
+              <div>
+                <strong>Fiabilidad A, B o C.</strong>
+                <span>Cuánto respaldo tiene cada información.</span>
+              </div>
+            </li>
+            <li class="ficha-note" data-ficha-note="tipo">
+              <span class="ficha-note-pin" aria-hidden="true"></span>
+              <div>
+                <strong>Tipo.</strong>
+                <span>Hecho, tradición u opinión, siempre separados.</span>
+              </div>
             </li>
           </ul>
         </div>
-      </div>
-    </section>
 
-    <!-- 6. La sidra en el mundo -->
-    <section id="mundo" class="section section-mundo" aria-labelledby="titulo-mundo">
-      <div class="wrap mundo-wrap">
-        <div class="mundo-ornament reveal-plate" aria-hidden="true">
-          <img src="img/ramas-manzano.svg" alt="" width="640" height="140" decoding="async">
-        </div>
-
-        <div class="mundo-header reveal-item">
-          <h2 id="titulo-mundo">La sidra en el mundo</h2>
-          <p class="section-lead">Estamos preparando un mapa con cada una.</p>
-        </div>
-
-        <ul class="regiones-list" aria-label="Regiones sidreras">
-          <li class="region-tag" style="--tag-delay: 0ms">Asturias</li>
-          <li class="region-tag" style="--tag-delay: 45ms">País Vasco</li>
-          <li class="region-tag" style="--tag-delay: 85ms">Galicia</li>
-          <li class="region-tag" style="--tag-delay: 120ms">Normandía</li>
-          <li class="region-tag" style="--tag-delay: 155ms">Bretaña</li>
-          <li class="region-tag" style="--tag-delay: 185ms">Inglaterra</li>
-          <li class="region-tag" style="--tag-delay: 215ms">Gales</li>
-          <li class="region-tag" style="--tag-delay: 245ms">Irlanda</li>
-          <li class="region-tag" style="--tag-delay: 270ms">Hesse</li>
-          <li class="region-tag" style="--tag-delay: 295ms">Quebec</li>
-          <li class="region-tag" style="--tag-delay: 320ms">Estados Unidos</li>
-          <li class="region-tag" style="--tag-delay: 345ms">Argentina</li>
-          <li class="region-tag" style="--tag-delay: 370ms">Chile</li>
-          <li class="region-tag" style="--tag-delay: 395ms">Chequia</li>
+        <ul class="ficha-rules">
+          <li class="ficha-rule reveal-item" style="--stagger: 0ms">
+            <strong>La memoria oral, como tal.</strong>
+            <span>Los testimonios se presentan como testimonios.</span>
+          </li>
+          <li class="ficha-rule reveal-item" style="--stagger: 55ms">
+            <strong>Sin alegaciones de salud.</strong>
+            <span>Contamos la cultura de la sidra, no le atribuimos beneficios.</span>
+          </li>
+          <li class="ficha-rule reveal-item" style="--stagger: 105ms">
+            <strong>Ilustraciones identificadas.</strong>
+            <span>Las generadas con IA irán rotuladas «Ilustración generada con IA».</span>
+          </li>
         </ul>
       </div>
     </section>
 
-    <!-- 7. Los temas que vamos a contar (único grupo de tarjetas con inclinación por muelle) -->
-    <section id="temas" class="section section-temas" aria-labelledby="titulo-temas">
+    <!-- 6. Lo que estamos preparando -->
+    <section id="preparando" class="section section-preparando" aria-labelledby="titulo-preparando">
       <div class="wrap">
         <div class="section-header reveal-item">
-          <h2 id="titulo-temas">Los temas que vamos a contar</h2>
+          <h2 id="titulo-preparando">Lo que estamos preparando</h2>
         </div>
 
-        <ul class="temas-grid">
-          <li class="tema-card reveal-item" data-tilt style="--stagger: 0ms">
-            <h3>Historia.</h3>
-            <p>Cómo ha cambiado la sidra y qué documentos permiten contarlo.</p>
-          </li>
-          <li class="tema-card reveal-item" data-tilt style="--stagger: 50ms">
-            <h3>La tierra.</h3>
-            <p>Los viveros, los injertos y los cuidados del árbol.</p>
-          </li>
-          <li class="tema-card reveal-item" data-tilt style="--stagger: 95ms">
-            <h3>El llagar.</h3>
-            <p>La prensa y el lugar que comparten nombre, y la mezcla de variedades dulces, ácidas y amargas.</p>
-          </li>
-          <li class="tema-card reveal-item" data-tilt style="--stagger: 135ms">
-            <h3>Las primeras sidras de la temporada.</h3>
-            <p>El momento de abrir, probar y conocer la nueva cosecha.</p>
-          </li>
-          <li class="tema-card reveal-item" data-tilt style="--stagger: 170ms">
-            <h3>Fiestas y espichas.</h3>
-            <p>Las celebraciones, sus costumbres y quienes las mantienen.</p>
-          </li>
-          <li class="tema-card reveal-item" data-tilt style="--stagger: 205ms">
-            <h3>Cultura.</h3>
-            <p>Hórreos, decoración y tradiciones que rodean a la manzana y a la sidra.</p>
-          </li>
-        </ul>
-      </div>
-    </section>
+        <!-- Bloque 1: Los temas (sin inclinación, cada uno con su icono de grabado propio) -->
+        <div class="prep-block">
+          <h3 class="prep-subtitle reveal-item">Los temas</h3>
+          <ul class="temas-grid">
+            <li class="tema-card reveal-item" style="--stagger: 0ms">
+              <img class="tema-icon" src="img/tema-historia.svg" alt="" width="80" height="80" decoding="async">
+              <div class="tema-copy">
+                <h4>Historia.</h4>
+                <p>Cómo ha cambiado la sidra y qué documentos permiten contarlo.</p>
+              </div>
+            </li>
+            <li class="tema-card reveal-item" style="--stagger: 45ms">
+              <img class="tema-icon" src="img/tema-tierra.svg" alt="" width="80" height="80" decoding="async">
+              <div class="tema-copy">
+                <h4>La tierra.</h4>
+                <p>Los viveros, los injertos y los cuidados del árbol.</p>
+              </div>
+            </li>
+            <li class="tema-card reveal-item" style="--stagger: 85ms">
+              <img class="tema-icon" src="img/tema-llagar.svg" alt="" width="80" height="80" decoding="async">
+              <div class="tema-copy">
+                <h4>El llagar.</h4>
+                <p>La prensa y el lugar que comparten nombre, y la mezcla de variedades dulces, ácidas y amargas.</p>
+              </div>
+            </li>
+            <li class="tema-card reveal-item" style="--stagger: 120ms">
+              <img class="tema-icon" src="img/tema-temporada.svg" alt="" width="80" height="80" decoding="async">
+              <div class="tema-copy">
+                <h4>Las primeras sidras de la temporada.</h4>
+                <p>El momento de abrir, probar y conocer la nueva cosecha.</p>
+              </div>
+            </li>
+            <li class="tema-card reveal-item" style="--stagger: 155ms">
+              <img class="tema-icon" src="img/tema-fiestas.svg" alt="" width="80" height="80" decoding="async">
+              <div class="tema-copy">
+                <h4>Fiestas y espichas.</h4>
+                <p>Las celebraciones, sus costumbres y quienes las mantienen.</p>
+              </div>
+            </li>
+            <li class="tema-card reveal-item" style="--stagger: 190ms">
+              <img class="tema-icon" src="img/tema-cultura.svg" alt="" width="80" height="80" decoding="async">
+              <div class="tema-copy">
+                <h4>Cultura.</h4>
+                <p>Hórreos, decoración y tradiciones que rodean a la manzana y a la sidra.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
 
-    <!-- 8. Lo que estamos preparando -->
-    <section id="preparando" class="section section-preparando" aria-labelledby="titulo-preparando">
-      <div class="wrap preparando-layout">
-        <div class="preparando-main">
-          <div class="section-header reveal-item">
-            <h2 id="titulo-preparando">Lo que estamos preparando</h2>
-          </div>
-
-          <ul class="preparando-list">
-            <li class="preparando-row reveal-item" style="--stagger: 0ms">
-              <div class="preparando-copy">
-                <h3>Entrevistas en vídeo.</h3>
+        <!-- Bloque 2: Los formatos (con miniatura dibujada de lo que vendrá) -->
+        <div class="prep-block prep-block-formatos">
+          <h3 class="prep-subtitle reveal-item">Los formatos</h3>
+          <ul class="formatos-grid">
+            <li class="formato-card reveal-item" style="--stagger: 0ms">
+              <div class="formato-thumb" aria-hidden="true">
+                <img src="img/formato-entrevistas.svg" alt="" width="320" height="168" decoding="async">
+              </div>
+              <div class="formato-body">
+                <div class="formato-head">
+                  <h4>Entrevistas en vídeo.</h4>
+                  <span class="status-badge">Próximamente</span>
+                </div>
                 <p>Lagareros y sidreros explican su oficio, y hablamos de quién hará sidra mañana.</p>
               </div>
-              <span class="status-badge">Próximamente</span>
             </li>
-            <li class="preparando-row reveal-item" style="--stagger: 45ms">
-              <div class="preparando-copy">
-                <h3>Mapa mundial interactivo.</h3>
+
+            <li class="formato-card reveal-item" style="--stagger: 45ms">
+              <div class="formato-thumb" aria-hidden="true">
+                <img src="img/formato-mapa.svg" alt="" width="320" height="168" decoding="async">
+              </div>
+              <div class="formato-body">
+                <div class="formato-head">
+                  <h4>Mapa mundial interactivo.</h4>
+                  <span class="status-badge">Próximamente</span>
+                </div>
                 <p>Las regiones sidreras, situadas y explicadas.</p>
               </div>
-              <span class="status-badge">Próximamente</span>
             </li>
-            <li class="preparando-row reveal-item" style="--stagger: 85ms">
-              <div class="preparando-copy">
-                <h3>Línea del tiempo.</h3>
+
+            <li class="formato-card reveal-item" style="--stagger: 85ms">
+              <div class="formato-thumb" aria-hidden="true">
+                <img src="img/formato-tiempo.svg" alt="" width="320" height="168" decoding="async">
+              </div>
+              <div class="formato-body">
+                <div class="formato-head">
+                  <h4>Línea del tiempo.</h4>
+                  <span class="status-badge">Próximamente</span>
+                </div>
                 <p>La historia de la sidra, ordenada y con sus documentos.</p>
               </div>
-              <span class="status-badge">Próximamente</span>
             </li>
-            <li class="preparando-row reveal-item" style="--stagger: 120ms">
-              <div class="preparando-copy">
-                <h3>Guía de Gijón.</h3>
+
+            <li class="formato-card reveal-item" style="--stagger: 120ms">
+              <div class="formato-thumb" aria-hidden="true">
+                <img src="img/formato-guia.svg" alt="" width="320" height="168" decoding="async">
+              </div>
+              <div class="formato-body">
+                <div class="formato-head">
+                  <h4>Guía de Gijón.</h4>
+                  <span class="status-badge">Próximamente</span>
+                </div>
                 <p>Lugares y costumbres para entender la ciudad a través de la sidra.</p>
               </div>
-              <span class="status-badge">Próximamente</span>
             </li>
-            <li class="preparando-row reveal-item" style="--stagger: 155ms">
-              <div class="preparando-copy">
-                <h3>Diccionario del Chigre.</h3>
+
+            <li class="formato-card reveal-item" style="--stagger: 155ms">
+              <div class="formato-thumb" aria-hidden="true">
+                <!-- Miniatura con solo las siete palabras sueltas de TEXTOS_v2.md, sin definición -->
+                <svg class="formato-dic-svg" viewBox="0 0 320 168" width="320" height="168" focusable="false">
+                  <rect width="320" height="168" rx="10" fill="#F6F0E3"></rect>
+                  <rect x="6" y="6" width="308" height="156" rx="7" fill="#FFFBF2" stroke="#1F2A22" stroke-width="1" stroke-opacity="0.28"></rect>
+                  <path d="M22,20 H154 C158,20 160,22 160,26 V146 C160,143 157,141 153,141 H22 Z" fill="#F6F0E3" stroke="#1F2A22" stroke-width="1.15" stroke-linejoin="round"></path>
+                  <path d="M298,20 H166 C162,20 160,22 160,26 V146 C160,143 163,141 167,141 H298 Z" fill="#FFFBF2" stroke="#1F2A22" stroke-width="1.15" stroke-linejoin="round"></path>
+                  <line x1="160" y1="24" x2="160" y2="145" stroke="#1F2A22" stroke-width="1.1" opacity="0.5"></line>
+                  <g class="dic-words">
+                    <text x="34" y="46" font-size="14.5" font-weight="650">Chigre</text>
+                    <text x="94" y="70" font-size="13.5" fill="#8F5A0E">Espicha</text>
+                    <text x="32" y="96" font-size="14" font-weight="650">Escanciado</text>
+                    <text x="92" y="124" font-size="14" fill="#44692A" font-weight="650">Llagar</text>
+                    <text x="176" y="48" font-size="14" font-weight="650">Pomarada</text>
+                    <text x="228" y="85" font-size="14" fill="#8A4A1C">Mayar</text>
+                    <text x="182" y="120" font-size="15" font-weight="650">Culín</text>
+                  </g>
+                  <g stroke="#1F2A22" stroke-width="0.6" stroke-opacity="0.2" stroke-dasharray="2 2">
+                    <line x1="32" y1="54" x2="146" y2="54"></line>
+                    <line x1="32" y1="104" x2="146" y2="104"></line>
+                    <line x1="176" y1="56" x2="284" y2="56"></line>
+                    <line x1="176" y1="95" x2="284" y2="95"></line>
+                  </g>
+                </svg>
+              </div>
+              <div class="formato-body">
+                <div class="formato-head">
+                  <h4>Diccionario del Chigre.</h4>
+                  <span class="status-badge">Próximamente</span>
+                </div>
                 <p>Las palabras de la sidra, explicadas una a una.</p>
               </div>
-              <span class="status-badge">Próximamente</span>
             </li>
-            <li class="preparando-row reveal-item" style="--stagger: 190ms">
-              <div class="preparando-copy">
-                <h3>Directorio de llagares y sidrerías.</h3>
+
+            <li class="formato-card reveal-item" style="--stagger: 190ms">
+              <div class="formato-thumb" aria-hidden="true">
+                <img src="img/formato-directorio.svg" alt="" width="320" height="168" decoding="async">
+              </div>
+              <div class="formato-body">
+                <div class="formato-head">
+                  <h4>Directorio de llagares y sidrerías.</h4>
+                  <span class="status-badge">Próximamente</span>
+                </div>
                 <p>Dónde están y cómo contactar.</p>
               </div>
-              <span class="status-badge">Próximamente</span>
             </li>
           </ul>
 
           <p class="editorial-note reveal-item">Los espacios patrocinados irán siempre marcados como Patrocinado y separados del contenido editorial.</p>
         </div>
-
-        <aside class="preparando-aside reveal-plate" aria-hidden="true">
-          <img src="img/botella-grabado.svg" alt="" width="280" height="400" decoding="async">
-        </aside>
       </div>
     </section>
 
-    <!-- 9. Cómo trabajamos -->
-    <section id="rigor" class="section section-rigor" aria-labelledby="titulo-rigor">
-      <div class="wrap rigor-frame">
-        <div class="rigor-header reveal-item">
-          <h2 id="titulo-rigor">Cómo trabajamos</h2>
-          <p class="section-lead">Estas son las reglas con las que publicaremos cada contenido.</p>
-        </div>
-
-        <ol class="rigor-grid">
-          <li class="rigor-item reveal-item" style="--stagger: 0ms">
-            <h3>Fuentes a la vista.</h3>
-            <p>Cada dato llevará su enlace y su fecha.</p>
-          </li>
-          <li class="rigor-item reveal-item" style="--stagger: 45ms">
-            <h3>Fiabilidad A, B o C.</h3>
-            <p>Indicaremos cuánto respaldo tiene cada información.</p>
-          </li>
-          <li class="rigor-item reveal-item" style="--stagger: 85ms">
-            <h3>Cada cosa en su sitio.</h3>
-            <p>Separamos hecho, tradición y opinión.</p>
-          </li>
-          <li class="rigor-item reveal-item" style="--stagger: 120ms">
-            <h3>La memoria oral, como tal.</h3>
-            <p>Los testimonios se presentan como testimonios.</p>
-          </li>
-          <li class="rigor-item reveal-item" style="--stagger: 155ms">
-            <h3>Sin alegaciones de salud.</h3>
-            <p>Contamos la cultura de la sidra, no le atribuimos beneficios.</p>
-          </li>
-          <li class="rigor-item reveal-item" style="--stagger: 190ms">
-            <h3>Ilustraciones identificadas.</h3>
-            <p>Las generadas con IA irán rotuladas «Ilustración generada con IA».</p>
-          </li>
-        </ol>
-      </div>
-    </section>
-
-    <!-- 11 y 12. Contacto y Síguenos -->
+    <!-- 7. Contacto -->
     <section id="contacto" class="section section-cierre" aria-labelledby="titulo-contacto">
       <div class="wrap cierre-grid">
         <div class="cierre-contacto reveal-item">
-          <h2 id="titulo-contacto">Escríbenos</h2>
-          <p class="section-lead">¿Tienes un llagar, una historia o una corrección que aportar? Te leemos.</p>
+          <h2 id="titulo-contacto">Cuéntanos tu llagar</h2>
+          <p class="section-lead">Buscamos lagareros, sidreros y gente de chigre que quiera contar su oficio. También agradecemos las correcciones.</p>
+          <div class="cierre-actions">
+            <a class="btn btn-primary" href="mailto:contacto@lasidra.es">Escríbenos</a>
+            <a class="btn btn-secondary" href="mailto:contacto@lasidra.es?subject=Av%C3%ADsame%20cuando%20salga%20lasidra.es">Avísame cuando salga</a>
+          </div>
           <a class="contact-mail" href="mailto:contacto@lasidra.es">contacto@lasidra.es</a>
         </div>
 
-        <div class="cierre-siguenos reveal-item" style="--stagger: 70ms">
-          <h2 id="titulo-siguenos">Síguenos</h2>
+        <aside class="cierre-siguenos reveal-item" style="--stagger: 70ms" aria-labelledby="titulo-siguenos">
+          <h3 id="titulo-siguenos">Síguenos</h3>
           <p>Pronto en YouTube, TikTok, Instagram y Facebook.</p>
-        </div>
+        </aside>
       </div>
     </section>
   </main>

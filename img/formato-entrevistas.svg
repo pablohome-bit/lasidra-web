@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 168" width="320" height="168">
+  <defs>
+    <pattern id="mh-vid" width="5.5" height="5.5" patternUnits="userSpaceOnUse" patternTransform="rotate(-36)">
+      <line x1="0" y1="0" x2="0" y2="5.5" stroke="#1F2A22" stroke-width="0.55" stroke-opacity="0.22"/>
+    </pattern>
+  </defs>
+  <rect width="320" height="168" rx="10" fill="#F6F0E3"/>
+  <rect x="6" y="6" width="308" height="156" rx="7" fill="#FFFBF2" stroke="#1F2A22" stroke-width="1" stroke-opacity="0.28"/>
+  <rect x="18" y="16" width="284" height="118" rx="5" fill="#F6F0E3" stroke="#1F2A22" stroke-width="1.1" stroke-opacity="0.55"/>
+  <!-- Ventanal de piedra a la izquierda -->
+  <rect x="30" y="28" width="44" height="58" rx="2" fill="#FFFBF2" stroke="#1F2A22" stroke-width="1"/>
+  <path d="M52,28 V86 M30,57 H74" stroke="#1F2A22" stroke-width="0.8" opacity="0.55"/>
+  <!-- Hilera de toneles horizontales grabados al fondo -->
+  <g opacity="0.82">
+    <path d="M214,44 C224,40 256,40 266,44 C274,56 274,88 266,100 C256,104 224,104 214,100 C206,88 206,56 214,44 Z" fill="#B5652A" fill-opacity="0.2" stroke="#1F2A22" stroke-width="1.15"/>
+    <path d="M240,41 C252,41 262,42 266,44 C274,56 274,88 266,100 C262,102 252,103 240,103 Z" fill="url(#mh-vid)"/>
+    <path d="M222,42 V102 M258,42 V102 M209,62 H271 M209,82 H271" stroke="#1F2A22" stroke-width="0.75" opacity="0.55"/>
+    <rect x="216" y="101" width="10" height="8" fill="#1F2A22" fill-opacity="0.35"/>
+    <rect x="254" y="101" width="10" height="8" fill="#1F2A22" fill-opacity="0.35"/>
+  </g>
+  <!-- Esquinas de encuadre de cámara -->
+  <path d="M26,30 V22 H34 M294,30 V22 H286 M26,120 V128 H34 M294,120 V128 H286" fill="none" stroke="#1F2A22" stroke-width="1.25" stroke-linecap="round"/>
+  <!-- Botón central de reproducir -->
+  <circle cx="156" cy="75" r="25" fill="#FFFBF2" stroke="#1F2A22" stroke-width="1.6"/>
+  <circle cx="156" cy="75" r="21" fill="#D9962B" fill-opacity="0.26" stroke="#1F2A22" stroke-width="0.7" stroke-dasharray="2 2"/>
+  <polygon points="149.5,63.5 170.5,75 149.5,86.5" fill="#1F2A22"/>
+  <!-- Barra de progreso muda (sin cifras) -->
+  <line x1="26" y1="146" x2="294" y2="146" stroke="#1F2A22" stroke-width="1.2" stroke-opacity="0.26" stroke-linecap="round"/>
+  <line x1="26" y1="146" x2="114" y2="146" stroke="#8F5A0E" stroke-width="2.4" stroke-linecap="round"/>
+  <circle cx="114" cy="146" r="3.8" fill="#D9962B" stroke="#1F2A22" stroke-width="1.2"/>
+</svg>
