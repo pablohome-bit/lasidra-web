@@ -1286,6 +1286,11 @@ html.js-motion .hero-plate {
   object-fit: cover;
 }
 
+/* Lámina vertical (escanciado): proporción 2:3, sin recorte */
+.gijon-img-frame img.gijon-img-portrait {
+  aspect-ratio: 2 / 3;
+}
+
 /* En la lámina ancha, encuadre panorámico de libro ilustrado en escritorio */
 @media (min-width: 720px) {
   .gijon-plate-wide .gijon-img-frame img {
